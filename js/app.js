@@ -47,9 +47,9 @@ h+='<button class="k-level '+(K.level==='Semua'?'active':'')+'" data-a="klevel|S
 Object.keys(c).forEach(function(x){h+='<button class="k-level '+(K.level===x?'active':'')+'" data-a="klevel|'+x+'"><span>'+x+'</span><strong>'+c[x]+'</strong></button>'});
 h+='</div>';
 if(K.level==='Nyumon'){
-h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>入門 · 18 bab</span></div><div class="k-levels">';
-h+='<button class="k-level '+(K.lesson==='Semua'?'active':'')+'" data-a="klesson|Semua"><span>Semua Bab</span><strong>'+c.Nyumon+'</strong></button>';
-for(var n=1;n<=18;n++){var count=K.items.filter(function(x){return x.level==='Nyumon'&&x.lesson===n}).length;h+='<button class="k-level '+(K.lesson===n?'active':'')+'" data-a="klesson|'+n+'"><span>Bab '+n+'</span><strong>'+count+'</strong></button>'}
+h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>入門 · 18 bab</span></div><div class="k-lessons-grid">';
+h+='<button class="k-lesson '+(K.lesson==='Semua'?'active':'')+'" data-a="klesson|Semua">Semua Bab</button>';
+for(var n=1;n<=18;n++){h+='<button class="k-lesson '+(K.lesson===n?'active':'')+'" data-a="klesson|'+n+'">Bab '+n+'</button>'}
 h+='</div>';
 }
 h+='<div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level+(K.level==='Nyumon'?(K.lesson==='Semua'?' · Semua bab':' · Bab '+K.lesson):''))+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button><button class="k-mode" data-a="kstart|test"><span class="k-mode-icon">✓</span><strong>Tes pilihan ganda</strong><small>Uji hafalan dengan 10 soal acak.</small><span class="k-mode-link">Mulai tes →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
