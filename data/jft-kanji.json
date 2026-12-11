@@ -4,504 +4,576 @@
     "word": "名前",
     "reading": "なまえ",
     "meaning": "nama",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 3
   },
   {
     "id": 2,
     "word": "国",
     "reading": "くに",
     "meaning": "negara",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 3
   },
   {
     "id": 3,
     "word": "私",
     "reading": "わたし",
     "meaning": "saya",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 3
   },
   {
     "id": 4,
     "word": "父",
     "reading": "ちち",
     "meaning": "ayah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 4
   },
   {
     "id": 5,
     "word": "母",
     "reading": "はは",
     "meaning": "ibu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 4
   },
   {
     "id": 6,
     "word": "子ども",
     "reading": "こども",
     "meaning": "anak",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 4
   },
   {
     "id": 7,
     "word": "日本",
     "reading": "にほん",
     "meaning": "Jepang",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 4
   },
   {
     "id": 8,
     "word": "水",
     "reading": "みず",
     "meaning": "air",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 5
   },
   {
     "id": 9,
     "word": "食べる",
     "reading": "たべる",
     "meaning": "makan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 5
   },
   {
     "id": 10,
     "word": "飲む",
     "reading": "のむ",
     "meaning": "minum",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 5
   },
   {
     "id": 11,
     "word": "魚",
     "reading": "さかな",
     "meaning": "ikan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 6
   },
   {
     "id": 12,
     "word": "肉",
     "reading": "にく",
     "meaning": "daging",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 6
   },
   {
     "id": 13,
     "word": "好き",
     "reading": "すき",
     "meaning": "suka",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 6
   },
   {
     "id": 14,
     "word": "家",
     "reading": "いえ",
     "meaning": "rumah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 7
   },
   {
     "id": 15,
     "word": "新しい",
     "reading": "あたらしい",
     "meaning": "baru",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 7
   },
   {
     "id": 16,
     "word": "広い",
     "reading": "ひろい",
     "meaning": "luas",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 7
   },
   {
     "id": 17,
     "word": "古い",
     "reading": "ふるい",
     "meaning": "lama / tua",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 7
   },
   {
     "id": 18,
     "word": "上",
     "reading": "うえ",
     "meaning": "atas",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 8
   },
   {
     "id": 19,
     "word": "下",
     "reading": "した",
     "meaning": "bawah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 8
   },
   {
     "id": 20,
     "word": "中",
     "reading": "なか",
     "meaning": "dalam / tengah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 8
   },
   {
     "id": 21,
     "word": "月曜日",
     "reading": "げつようび",
     "meaning": "Senin",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 22,
     "word": "火曜日",
     "reading": "かようび",
     "meaning": "Selasa",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 23,
     "word": "水曜日",
     "reading": "すいようび",
     "meaning": "Rabu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 24,
     "word": "木曜日",
     "reading": "もくようび",
     "meaning": "Kamis",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 25,
     "word": "金曜日",
     "reading": "きんようび",
     "meaning": "Jumat",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 26,
     "word": "土曜日",
     "reading": "どようび",
     "meaning": "Sabtu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 27,
     "word": "日曜日",
     "reading": "にちようび",
     "meaning": "Minggu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 9
   },
   {
     "id": 28,
     "word": "朝",
     "reading": "あさ",
     "meaning": "pagi",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 29,
     "word": "昼",
     "reading": "ひる",
     "meaning": "siang",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 30,
     "word": "夜",
     "reading": "よる",
     "meaning": "malam",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 31,
     "word": "～時",
     "reading": "～じ",
     "meaning": "pukul / jam",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 32,
     "word": "～分",
     "reading": "～ふん・ぷん",
     "meaning": "menit",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 33,
     "word": "～半",
     "reading": "～はん",
     "meaning": "setengah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 34,
     "word": "～枚",
     "reading": "～まい",
     "meaning": "lembar (penghitung)",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 10
   },
   {
     "id": 35,
     "word": "読む",
     "reading": "よむ",
     "meaning": "membaca",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 36,
     "word": "聞く",
     "reading": "きく",
     "meaning": "mendengar / bertanya",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 37,
     "word": "見る",
     "reading": "みる",
     "meaning": "melihat",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 38,
     "word": "本",
     "reading": "ほん",
     "meaning": "buku",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 39,
     "word": "友だち",
     "reading": "ともだち",
     "meaning": "teman",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 40,
     "word": "何",
     "reading": "なに・なん",
     "meaning": "apa",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 11
   },
   {
     "id": 41,
     "word": "～年",
     "reading": "～ねん",
     "meaning": "tahun",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 42,
     "word": "～月",
     "reading": "～がつ",
     "meaning": "bulan (nama bulan)",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 43,
     "word": "～日",
     "reading": "～にち",
     "meaning": "tanggal / hari",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 445,
     "word": "一日",
     "reading": "ついたち",
     "meaning": "tanggal 1",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 446,
     "word": "二日",
     "reading": "ふつか",
     "meaning": "tanggal 2",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 44,
     "word": "今日",
     "reading": "きょう",
     "meaning": "hari ini",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 45,
     "word": "今週",
     "reading": "こんしゅう",
     "meaning": "minggu ini",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 46,
     "word": "今度",
     "reading": "こんど",
     "meaning": "kali ini / berikutnya",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 12
   },
   {
     "id": 47,
     "word": "東",
     "reading": "ひがし",
     "meaning": "timur",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 48,
     "word": "西",
     "reading": "にし",
     "meaning": "barat",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 49,
     "word": "南",
     "reading": "みなみ",
     "meaning": "selatan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 50,
     "word": "北",
     "reading": "きた",
     "meaning": "utara",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 51,
     "word": "会社",
     "reading": "かいしゃ",
     "meaning": "perusahaan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 52,
     "word": "来る",
     "reading": "くる",
     "meaning": "datang",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 53,
     "word": "行く",
     "reading": "いく",
     "meaning": "pergi",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 54,
     "word": "乗る",
     "reading": "のる",
     "meaning": "naik kendaraan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 13
   },
   {
     "id": 55,
     "word": "大きい",
     "reading": "おおきい",
     "meaning": "besar",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 56,
     "word": "小さい",
     "reading": "ちいさい",
     "meaning": "kecil",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 57,
     "word": "高い",
     "reading": "たかい",
     "meaning": "tinggi / mahal",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 58,
     "word": "低い",
     "reading": "ひくい",
     "meaning": "rendah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 59,
     "word": "前",
     "reading": "まえ",
     "meaning": "depan / sebelum",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 60,
     "word": "後ろ",
     "reading": "うしろ",
     "meaning": "belakang",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 61,
     "word": "横",
     "reading": "よこ",
     "meaning": "samping",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 14
   },
   {
     "id": 62,
     "word": "入口",
     "reading": "いりぐち",
     "meaning": "pintu masuk",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 63,
     "word": "出口",
     "reading": "でぐち",
     "meaning": "pintu keluar",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 64,
     "word": "～階",
     "reading": "～かい",
     "meaning": "lantai (gedung)",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 65,
     "word": "押す",
     "reading": "おす",
     "meaning": "menekan / mendorong",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 66,
     "word": "引く",
     "reading": "ひく",
     "meaning": "menarik",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 67,
     "word": "安い",
     "reading": "やすい",
     "meaning": "murah",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 15
   },
   {
     "id": 68,
     "word": "一",
     "reading": "いち",
     "meaning": "satu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 69,
     "word": "二",
     "reading": "に",
     "meaning": "dua",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 70,
     "word": "三",
     "reading": "さん",
     "meaning": "tiga",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 71,
@@ -512,21 +584,24 @@
     "readings": [
       "よん",
       "し"
-    ]
+    ],
+    "lesson": 16
   },
   {
     "id": 72,
     "word": "五",
     "reading": "ご",
     "meaning": "lima",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 73,
     "word": "六",
     "reading": "ろく",
     "meaning": "enam",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 74,
@@ -537,14 +612,16 @@
     "readings": [
       "なな",
       "しち"
-    ]
+    ],
+    "lesson": 16
   },
   {
     "id": 75,
     "word": "八",
     "reading": "はち",
     "meaning": "delapan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 76,
@@ -555,119 +632,136 @@
     "readings": [
       "きゅう",
       "く"
-    ]
+    ],
+    "lesson": 16
   },
   {
     "id": 77,
     "word": "十",
     "reading": "じゅう",
     "meaning": "sepuluh",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 16
   },
   {
     "id": 78,
     "word": "百",
     "reading": "ひゃく",
     "meaning": "seratus",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 79,
     "word": "千",
     "reading": "せん",
     "meaning": "seribu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 80,
     "word": "万",
     "reading": "まん",
     "meaning": "sepuluh ribu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 81,
     "word": "～円",
     "reading": "～えん",
     "meaning": "yen",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 82,
     "word": "休み",
     "reading": "やすみ",
     "meaning": "libur / istirahat",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 83,
     "word": "映画",
     "reading": "えいが",
     "meaning": "film",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 84,
     "word": "日本語",
     "reading": "にほんご",
     "meaning": "bahasa Jepang",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 85,
     "word": "勉強",
     "reading": "べんきょう",
     "meaning": "belajar",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 86,
     "word": "買う",
     "reading": "かう",
     "meaning": "membeli",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 17
   },
   {
     "id": 87,
     "word": "温泉",
     "reading": "おんせん",
     "meaning": "pemandian air panas",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 88,
     "word": "予定",
     "reading": "よてい",
     "meaning": "rencana / jadwal",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 89,
     "word": "来週",
     "reading": "らいしゅう",
     "meaning": "minggu depan",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 90,
     "word": "会う",
     "reading": "あう",
     "meaning": "bertemu",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 91,
     "word": "入る",
     "reading": "はいる",
     "meaning": "masuk",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 92,
     "word": "旅行",
     "reading": "りょこう",
     "meaning": "perjalanan / wisata",
-    "level": "Nyumon"
+    "level": "Nyumon",
+    "lesson": 18
   },
   {
     "id": 93,
