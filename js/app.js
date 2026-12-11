@@ -46,15 +46,15 @@ var h='<section class="k-hero"><div class="k-eyebrow">IRODORI · JFT-BASIC</div>
 h+='<button class="k-level '+(K.level==='Semua'?'active':'')+'" data-a="klevel|Semua"><span>Semua tingkat</span><strong>'+K.items.length+'</strong></button>';
 Object.keys(c).forEach(function(x){h+='<button class="k-level '+(K.level===x?'active':'')+'" data-a="klevel|'+x+'"><span>'+x+'</span><strong>'+c[x]+'</strong></button>'});
 h+='</div>';
-if(K.level==='Nyumon'){
-h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>入門 · 18 bab</span></div><div class="k-lessons-grid">';
+if(K.level==='Nyumon'||K.level==='Shokyu 1'){
+h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>'+(K.level==='Nyumon'?'入門':'初級1')+' · 18 bab</span></div><div class="k-lessons-grid">';
 h+='<button class="k-lesson '+(K.lesson==='Semua'?'active':'')+'" data-a="klesson|Semua">Semua Bab</button>';
 for(var n=1;n<=18;n++){h+='<button class="k-lesson '+(K.lesson===n?'active':'')+'" data-a="klesson|'+n+'">Bab '+n+'</button>'}
 h+='</div>';
 }
 h+='<div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level+(K.level==='Nyumon'?(K.lesson==='Semua'?' · Semua bab':' · Bab '+K.lesson):''))+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button><button class="k-mode" data-a="kstart|test"><span class="k-mode-icon">✓</span><strong>Tes pilihan ganda</strong><small>Uji hafalan dengan 10 soal acak.</small><span class="k-mode-link">Mulai tes →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
 function kLoad(){return get('data/jft-kanji.json').then(function(a){K.items=a;K.pool=a.slice();kanjiHome()})}
-function kstart(mode){K.mode=mode;K.pool=shuffle(K.items.filter(function(x){return (K.level==='Semua'||x.level===K.level)&&(K.level!=='Nyumon'||K.lesson==='Semua'||x.lesson===K.lesson)}));K.i=0;K.shown=false;K.answers=[];if(mode==='test'){K.questions=K.pool.slice(0,Math.min(10,K.pool.length));ktest()}else kcard()}
+function kstart(mode){K.mode=mode;K.pool=shuffle(K.items.filter(function(x){return (K.level==='Semua'||x.level===K.level)&&((K.level!=='Nyumon'&&K.level!=='Shokyu 1')||K.lesson==='Semua'||x.lesson===K.lesson)}));K.i=0;K.shown=false;K.answers=[];if(mode==='test'){K.questions=K.pool.slice(0,Math.min(10,K.pool.length));ktest()}else kcard()}
 function kcard(){var x=K.pool[K.i];if(!x){kanjiHome();return}var pct=Math.round(K.i/K.pool.length*100);var h='<div class="bar"><b>Flashcard</b><button class="x" data-a="khome">✕</button></div><div class="k-progress-head"><span>'+x.level+'</span><strong>'+(K.i+1)+' / '+K.pool.length+'</strong></div><div class="k-progress"><i style="width:'+pct+'%"></i></div><div class="kanji-card"><span class="k-card-label">Apa arti kosakata ini?</span><div class="kanji-word">'+esc(x.word)+'</div>';
 if(K.shown){h+='<div class="kanji-answer"><span>'+esc((x.readings&&x.readings.length)?x.readings.join('・'):x.reading)+'</span><strong>'+esc(x.meaning)+'</strong>';if(typeof x.note==='string'&&x.note.trim())h+='<small class="kanji-note" style="display:block;width:100%;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-size:14px;line-height:1.5;color:var(--mut);font-weight:400;text-align:left">'+esc(x.note)+'</small>';h+='</div>';}h+='</div>';
 if(!K.shown)h+=btn('Tampilkan bacaan & arti','kreveal','pri');else h+='<div class="k-card-actions">'+btn('Sudah hafal','knext','pri')+btn('Belum hafal','kagain')+'</div>';
