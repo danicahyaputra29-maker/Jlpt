@@ -46,55 +46,21 @@ var h='<section class="k-hero"><div class="k-eyebrow">IRODORI · JFT-BASIC</div>
 h+='<button class="k-level '+(K.level==='Semua'?'active':'')+'" data-a="klevel|Semua"><span>Semua tingkat</span><strong>'+K.items.length+'</strong></button>';
 Object.keys(c).forEach(function(x){h+='<button class="k-level '+(K.level===x?'active':'')+'" data-a="klevel|'+x+'"><span>'+x+'</span><strong>'+c[x]+'</strong></button>'});
 h+='</div>';
-if(K.level==='Nyumon'||K.level==='Shokyu 1'){
+if(K.level==='Nyumon'||K.level==='Shokyu 1'||K.level==='Shokyu 2'){
 h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>'+(K.level==='Nyumon'?'入門':'初級1')+' · 18 bab</span></div><div class="k-lessons-grid">';
 h+='<button class="k-lesson '+(K.lesson==='Semua'?'active':'')+'" data-a="klesson|Semua">Semua Bab</button>';
 for(var n=1;n<=18;n++){h+='<button class="k-lesson '+(K.lesson===n?'active':'')+'" data-a="klesson|'+n+'">Bab '+n+'</button>'}
 h+='</div>';
 }
-h+='<div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level+((K.level==='Nyumon'||K.level==='Shokyu 1')?(K.lesson==='Semua'?' · Semua bab':' · Bab '+K.lesson):''))+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button><button class="k-mode" data-a="kstart|test"><span class="k-mode-icon">✓</span><strong>Tes pilihan ganda</strong><small>Uji hafalan dengan 10 soal acak.</small><span class="k-mode-link">Mulai tes →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
+h+='<div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level+((K.level==='Nyumon'||K.level==='Shokyu 1'||K.level==='Shokyu 2')?(K.lesson==='Semua'?' · Semua bab':' · Bab '+K.lesson):''))+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
 function kLoad(){return get('data/jft-kanji.json').then(function(a){K.items=a;K.pool=a.slice();kanjiHome()})}
-function kstart(mode){K.mode=mode;K.pool=shuffle(K.items.filter(function(x){return (K.level==='Semua'||x.level===K.level)&&((K.level!=='Nyumon'&&K.level!=='Shokyu 1')||K.lesson==='Semua'||x.lesson===K.lesson)}));K.i=0;K.shown=false;K.answers=[];if(mode==='test'){K.questions=K.pool.slice(0,Math.min(10,K.pool.length));ktest()}else kcard()}
+function kstart(){K.pool=shuffle(K.items.filter(function(x){return (K.level==='Semua'||x.level===K.level)&&((K.level!=='Nyumon'&&K.level!=='Shokyu 1'&&K.level!=='Shokyu 2')||K.lesson==='Semua'||x.lesson===K.lesson||(x.lessons||[]).includes(K.lesson))}));K.i=0;K.shown=false;kcard()}
 function kcard(){var x=K.pool[K.i];if(!x){kanjiHome();return}var pct=Math.round(K.i/K.pool.length*100);var h='<div class="bar"><b>Flashcard</b><button class="x" data-a="khome">✕</button></div><div class="k-progress-head"><span>'+x.level+'</span><strong>'+(K.i+1)+' / '+K.pool.length+'</strong></div><div class="k-progress"><i style="width:'+pct+'%"></i></div><div class="kanji-card"><span class="k-card-label">Apa arti kosakata ini?</span><div class="kanji-word">'+esc(x.word)+'</div>';
 if(K.shown){h+='<div class="kanji-answer"><span>'+esc((x.readings&&x.readings.length)?x.readings.join('・'):x.reading)+'</span><strong>'+esc(x.meaning)+'</strong>';if(typeof x.note==='string'&&x.note.trim())h+='<small class="kanji-note" style="display:block;width:100%;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-size:14px;line-height:1.5;color:var(--mut);font-weight:400;text-align:left">'+esc(x.note)+'</small>';h+='</div>';}h+='</div>';
 if(!K.shown)h+=btn('Tampilkan bacaan & arti','kreveal','pri');else h+='<div class="k-card-actions">'+btn('Sudah hafal','knext','pri')+btn('Belum hafal','kagain')+'</div>';
 h+=btn('Kembali ke materi','khome');show(h)}
-function ktest(){
-var x=K.questions[K.i];
-if(!x){
-var total=K.questions.length*2,n=K.answers.reduce(function(a,v){return a+(v.reading?1:0)+(v.meaning?1:0)},0);
-var h='<h2>Hasil tes kanji</h2><div class="sc">'+n+' / '+total+'</div><p>'+Math.round(n/total*100)+'% benar</p><p>Nilai bacaan: '+K.answers.filter(function(v){return v.reading}).length+' / '+K.questions.length+'</p><p>Nilai arti: '+K.answers.filter(function(v){return v.meaning}).length+' / '+K.questions.length+'</p>';
-show(h+btn('Tes lagi','kstart|test','pri')+btn('Kembali','khome'));return
-}
-if(!K.readingOpts||K.currentId!==x.id){
-K.currentId=x.id;
-var correctReadings=(x.readings&&x.readings.length)?x.readings:[x.reading];
-var readingPool=[];K.items.forEach(function(y){var rs=(y.readings&&y.readings.length)?y.readings:[y.reading];rs.forEach(function(r){if(correctReadings.indexOf(r)===-1&&readingPool.indexOf(r)===-1)readingPool.push(r)})});
-K.readingOpts=shuffle(correctReadings.concat(shuffle(readingPool).slice(0,Math.max(0,4-correctReadings.length))));
-K.meaningOpts=shuffle([x].concat(shuffle(K.items.filter(function(y){return y.id!==x.id&&y.meaning!==x.meaning})).slice(0,3)));
-K.selectedReading=null;K.selectedMeaning=null
-}
-var pct=Math.round(K.i/K.questions.length*100);
-var h='<div class="bar"><b>Tes kanji</b><button class="x" data-a="khome">✕</button></div><div class="k-progress-head"><span>Pertanyaan '+(K.i+1)+' / '+K.questions.length+'</span><strong>'+pct+'%</strong></div><div class="k-progress"><i style="width:'+pct+'%"></i></div><div class="kanji-card k-test-card"><span class="k-card-label">Tentukan bacaan dan arti</span><div class="kanji-word">'+esc(x.word)+'</div></div>';
-h+='<section class="k-question-group"><h3>1. Pilih salah satu bacaan hiragana yang benar</h3><div class="k-options">';
-K.readingOpts.forEach(function(r,i){h+='<button class="k-option '+(K.selectedReading===r?'selected':'')+'" data-a="kpick|reading|'+r+'"><span>'+String.fromCharCode(65+i)+'</span>'+esc(r)+'</button>'});
-h+='</div></section><section class="k-question-group"><h3>2. Pilih arti bahasa Indonesia</h3><div class="k-options">';
-K.meaningOpts.forEach(function(o,i){h+='<button class="k-option '+(K.selectedMeaning===o.id?'selected':'')+'" data-a="kpick|meaning|'+o.id+'"><span>'+String.fromCharCode(65+i)+'</span>'+esc(o.meaning)+'</button>'});
-h+='</div></section>';
-h+=btn('Soal berikutnya','knexttest','pri');
-show(h)
-}
-function kpick(type,id){if(type==='reading')K.selectedReading=id;else K.selectedMeaning=+id;ktest(true)}
-function knexttest(){
-if(K.selectedReading==null||K.selectedMeaning==null){alert('Pilih satu jawaban untuk bacaan dan satu jawaban untuk arti.');return}
-var x=K.questions[K.i];
-var validReadings=(x.readings&&x.readings.length)?x.readings:[x.reading];
-K.answers.push({reading:validReadings.indexOf(K.selectedReading)!==-1,meaning:K.selectedMeaning===x.id});
-K.i++;K.currentId=null;K.readingOpts=null;K.meaningOpts=null;K.selectedReading=null;K.selectedMeaning=null;ktest()
-}
-
 var A={
- home:function(){clearInterval(tick);var cat='<svg class="home-cat" viewBox="0 0 360 270" role="img" aria-label="Ilustrasi kucing"><path d="M84 111 99 35q3-14 15-4l52 48q25-8 49 0l50-48q12-11 16 4l15 77c14 17 21 39 21 63 0 53-44 83-118 83S79 227 79 174c0-24 1-45 5-63Z" fill="#fff" stroke="#204f91" stroke-width="7" stroke-linejoin="round"/><path d="m105 47 39 36-42 15Z" fill="#f6b7c4"/><path d="m270 47-39 36 42 15Z" fill="#f6b7c4"/><path d="M91 119q28-31 63-12M213 107q34-19 62 12" fill="none" stroke="#8b9ab2" stroke-width="15" stroke-linecap="round"/><path d="M125 153q15-18 30 0M220 153q15-18 30 0" fill="none" stroke="#173d78" stroke-width="7" stroke-linecap="round"/><ellipse cx="107" cy="169" rx="15" ry="10" fill="#f6b7c4"/><ellipse cx="269" cy="169" rx="15" ry="10" fill="#f6b7c4"/><path d="m184 163-9 7q9 9 18 0Z" fill="#e98b9b"/><path d="M184 171q-2 23-19 13M184 171q2 23 19 13" fill="none" stroke="#173d78" stroke-width="5" stroke-linecap="round"/><path d="M80 178 48 172M81 190 49 194M287 178l31-6M287 190l32 4" stroke="#204f91" stroke-width="4" stroke-linecap="round"/><path d="M106 217q-18 2-20 19-2 17 19 18h47q17-1 16-17-1-19-22-20M207 217q-18 2-20 19-2 17 19 18h47q17-1 16-17-1-19-22-20" fill="#fff" stroke="#204f91" stroke-width="6" stroke-linejoin="round"/></svg>';var h='<main class="home-page"><header class="home-header"><div class="home-brand"><span class="home-cap">あ</span><div><strong>日本語の勉強</strong><small>Nihongo no Benkyou</small></div></div></header><section class="home-welcome"><div class="home-welcome-copy"><span class="home-welcome-kicker">WELCOME</span><h1>ようこそ！</h1><span class="home-underline"></span></div>'+cat+'</section><section class="home-options"><button class="home-choice home-jft" data-a="kload"><span class="home-choice-icon">✿</span><span class="home-choice-copy"><strong>JFT Basic</strong><small>Kanji & Kosakata · Flashcard dan Tes</small></span></button><button class="home-choice home-jlpt" data-a="jlptHome"><span class="home-choice-icon">文</span><span class="home-choice-copy"><strong>JLPT</strong><small>Latihan lengkap untuk JLPT</small></span></button></section><section class="home-features"><div class="home-feature-title"><span></span><h2>✿ Fitur</h2><span></span></div><div class="home-feature-grid"><div class="home-feature"><span>▤</span><strong>Latihan Soal</strong></div><div class="home-feature"><span>▥</span><strong>Simulasi Ujian</strong></div><div class="home-feature"><span>▱</span><strong>Flashcard</strong></div><div class="home-feature"><span>◷</span><strong>Riwayat</strong></div></div></section></main>';show(h)},
+ home:function(){clearInterval(tick);var cat='<svg class="home-cat" viewBox="0 0 360 270" role="img" aria-label="Ilustrasi kucing"><path d="M84 111 99 35q3-14 15-4l52 48q25-8 49 0l50-48q12-11 16 4l15 77c14 17 21 39 21 63 0 53-44 83-118 83S79 227 79 174c0-24 1-45 5-63Z" fill="#fff" stroke="#204f91" stroke-width="7" stroke-linejoin="round"/><path d="m105 47 39 36-42 15Z" fill="#f6b7c4"/><path d="m270 47-39 36 42 15Z" fill="#f6b7c4"/><path d="M91 119q28-31 63-12M213 107q34-19 62 12" fill="none" stroke="#8b9ab2" stroke-width="15" stroke-linecap="round"/><path d="M125 153q15-18 30 0M220 153q15-18 30 0" fill="none" stroke="#173d78" stroke-width="7" stroke-linecap="round"/><ellipse cx="107" cy="169" rx="15" ry="10" fill="#f6b7c4"/><ellipse cx="269" cy="169" rx="15" ry="10" fill="#f6b7c4"/><path d="m184 163-9 7q9 9 18 0Z" fill="#e98b9b"/><path d="M184 171q-2 23-19 13M184 171q2 23 19 13" fill="none" stroke="#173d78" stroke-width="5" stroke-linecap="round"/><path d="M80 178 48 172M81 190 49 194M287 178l31-6M287 190l32 4" stroke="#204f91" stroke-width="4" stroke-linecap="round"/><path d="M106 217q-18 2-20 19-2 17 19 18h47q17-1 16-17-1-19-22-20M207 217q-18 2-20 19-2 17 19 18h47q17-1 16-17-1-19-22-20" fill="#fff" stroke="#204f91" stroke-width="6" stroke-linejoin="round"/></svg>';var h='<main class="home-page"><header class="home-header"><div class="home-brand"><span class="home-cap">あ</span><div><strong>日本語の勉強</strong><small>Nihongo no Benkyou</small></div></div></header><section class="home-welcome"><div class="home-welcome-copy"><span class="home-welcome-kicker">WELCOME</span><h1>ようこそ！</h1><span class="home-underline"></span></div>'+cat+'</section><section class="home-options"><button class="home-choice home-jft" data-a="kload"><span class="home-choice-icon">✿</span><span class="home-choice-copy"><strong>JFT Basic</strong><small>Kanji & Kosakata · Flashcard</small></span></button><button class="home-choice home-jlpt" data-a="jlptHome"><span class="home-choice-icon">文</span><span class="home-choice-copy"><strong>JLPT</strong><small>Latihan lengkap untuk JLPT</small></span></button></section><section class="home-features"><div class="home-feature-title"><span></span><h2>✿ Fitur</h2><span></span></div><div class="home-feature-grid"><div class="home-feature"><span>▤</span><strong>Latihan Soal</strong></div><div class="home-feature"><span>▥</span><strong>Simulasi Ujian</strong></div><div class="home-feature"><span>▱</span><strong>Flashcard</strong></div><div class="home-feature"><span>◷</span><strong>Riwayat</strong></div></div></section></main>';show(h)},
  jlptHome:function(){clearInterval(tick);var levels=Object.keys(CFG.levels),h='<main class="jlpt-page jlpt-dashboard"><section class="jlpt-hero"><div class="jlpt-eyebrow">JAPANESE LANGUAGE PROFICIENCY TEST</div><h1>Latihan JLPT</h1><p>Pilih tingkat kemampuan dan mulai latihan soal.</p><div class="jlpt-hero-meta"><strong>N5 – N1</strong><span>Simulasi latihan</span></div><div class="jlpt-hero-mark">日本語</div></section><div class="jlpt-section-head"><h2>Pilih level</h2><span>'+levels.length+' tingkat tersedia</span></div><div class="jlpt-level-grid">';
   levels.forEach(function(l,i){h+='<button class="jlpt-level-card" data-a="menu|'+l+'"><span class="jlpt-level-number">'+l+'</span><span class="jlpt-level-caption">Mulai latihan</span><span class="jlpt-level-index">0'+(i+1)+'</span></button>'});
   h+='</div><div class="jlpt-note"><span class="jlpt-note-icon">i</span><p>Soal merupakan simulasi buatan sendiri, bukan soal resmi. 聴解 (listening) menyusul setelah audio tersedia.</p></div>';
@@ -104,12 +70,11 @@ var A={
  khome:function(){kanjiHome()},
  klevel:function(level){K.level=level;K.lesson='Semua';kanjiHome()},
  klesson:function(lesson){K.lesson=lesson==='Semua'?'Semua':+lesson;kanjiHome()},
- kstart:function(mode){kstart(mode)},
+ kstart:function(){kstart()},
  kreveal:function(){K.shown=true;kcard()},
  knext:function(){K.i++;K.shown=false;kcard()},
  kagain:function(){var x=K.pool.splice(K.i,1)[0];K.pool.push(x);K.shown=false;kcard()},
- kpick:function(type,id){kpick(type,id)},
- knexttest:function(){knexttest()},
+
  menu:function(lv){var L=CFG.levels[lv],h='<main class="jlpt-page jlpt-menu"><section class="jlpt-menu-hero"><div class="jlpt-eyebrow">PILIHAN LATIHAN</div><h1>'+esc(lv)+'</h1><p>Pilih simulasi lengkap atau latihan berdasarkan bagian dan tipe soal.</p></section>'+btn('Simulasi penuh (timer per bagian)','full|'+lv,'pri jlpt-full-button')+'<div class="jlpt-section-grid">';
   L.sections.forEach(function(s,i){h+='<section class="jlpt-section-card"><div class="jlpt-section-card-head"><div><span class="jlpt-section-kicker">BAGIAN '+(i+1)+'</span><h2>'+esc(s.name)+'</h2></div><span class="jlpt-duration">'+esc(s.min)+' menit</span></div>'+btn('Latihan seluruh bagian','sec|'+lv+'|'+i,'jlpt-section-all')+'<div class="jlpt-mondai-grid">';
    s.m.forEach(function(m){h+='<button class="jlpt-mondai" data-a="mon|'+lv+'|'+i+'|'+m[0]+'"><span>問題'+m[0]+'</span><strong>'+esc(CFG.types[m[2]][0])+'</strong><i>›</i></button>'});h+='</div></section>'});
