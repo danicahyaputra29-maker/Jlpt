@@ -2200,35 +2200,40 @@
     "word": "山",
     "reading": "やま",
     "meaning": "gunung",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 269,
     "word": "川",
     "reading": "かわ",
     "meaning": "sungai",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 270,
     "word": "海",
     "reading": "うみ",
     "meaning": "laut",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 271,
     "word": "島",
     "reading": "しま",
     "meaning": "pulau",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 272,
     "word": "森",
     "reading": "もり",
     "meaning": "hutan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 273,
@@ -2236,105 +2241,120 @@
     "reading": "きゃく",
     "meaning": "tamu / pengunjung",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Dalam konteks toko atau restoran, 客 juga dapat berarti pelanggan."
+    "note": "Catatan tambahan: Dalam konteks toko atau restoran, 客 juga dapat berarti pelanggan.",
+    "lesson": 1
   },
   {
     "id": 274,
     "word": "観光地",
     "reading": "かんこうち",
     "meaning": "tempat wisata",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 275,
     "word": "意味",
     "reading": "いみ",
     "meaning": "arti / makna",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 276,
     "word": "経験",
     "reading": "けいけん",
     "meaning": "pengalaman",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 1
   },
   {
     "id": 277,
     "word": "写真",
     "reading": "しゃしん",
     "meaning": "foto",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 278,
     "word": "歌",
     "reading": "うた",
     "meaning": "lagu",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 279,
     "word": "歌手",
     "reading": "かしゅ",
     "meaning": "penyanyi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 280,
     "word": "上手",
     "reading": "じょうず",
     "meaning": "mahir / pandai",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 281,
     "word": "明るい",
     "reading": "あかるい",
     "meaning": "terang / ceria",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 282,
     "word": "長い",
     "reading": "ながい",
     "meaning": "panjang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 283,
     "word": "短い",
     "reading": "みじかい",
     "meaning": "pendek",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 284,
     "word": "着る",
     "reading": "きる",
     "meaning": "memakai (pakaian)",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 285,
     "word": "立つ",
     "reading": "たつ",
     "meaning": "berdiri",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 286,
     "word": "泣く",
     "reading": "なく",
     "meaning": "menangis",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 2
   },
   {
     "id": 287,
     "word": "注文",
     "reading": "ちゅうもん",
     "meaning": "pesanan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 288,
@@ -2342,42 +2362,48 @@
     "reading": "かいけい",
     "meaning": "pembayaran / kasir",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: 会計 berarti pembayaran atau urusan pembayaran. Jangan tertukar dengan kasir sebagai orang yang melayani pembayaran."
+    "note": "Catatan tambahan: 会計 berarti pembayaran atau urusan pembayaran. Jangan tertukar dengan kasir sebagai orang yang melayani pembayaran.",
+    "lesson": 3
   },
   {
     "id": 289,
     "word": "予約",
     "reading": "よやく",
     "meaning": "reservasi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 290,
     "word": "電話番号",
     "reading": "でんわばんごう",
     "meaning": "nomor telepon",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 291,
     "word": "～様",
     "reading": "～さま",
     "meaning": "Tuan / Nyonya (sopan)",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 292,
     "word": "ご飯",
     "reading": "ごはん",
     "meaning": "nasi / makanan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 293,
     "word": "牛乳",
     "reading": "ぎゅうにゅう",
     "meaning": "susu sapi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 294,
@@ -2385,49 +2411,56 @@
     "reading": "なま",
     "meaning": "mentah / segar",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Maknanya bergantung pada konteks. 生の魚 berarti ikan mentah."
+    "note": "Catatan tambahan: Maknanya bergantung pada konteks. 生の魚 berarti ikan mentah.",
+    "lesson": 3
   },
   {
     "id": 295,
     "word": "禁煙",
     "reading": "きんえん",
     "meaning": "dilarang merokok",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 296,
     "word": "自由",
     "reading": "じゆう",
     "meaning": "bebas",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 3
   },
   {
     "id": 297,
     "word": "塩",
     "reading": "しお",
     "meaning": "garam",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 298,
     "word": "油",
     "reading": "あぶら",
     "meaning": "minyak",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 299,
     "word": "量",
     "reading": "りょう",
     "meaning": "jumlah / takaran",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 300,
     "word": "～方",
     "reading": "～かた",
     "meaning": "cara ...",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 301,
@@ -2435,126 +2468,144 @@
     "reading": "～や",
     "meaning": "toko / penjual",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Akhiran yang sering digunakan untuk nama toko. Contoh: 本屋（ほんや）= toko buku."
+    "note": "Catatan tambahan: Akhiran yang sering digunakan untuk nama toko. Contoh: 本屋（ほんや）= toko buku.",
+    "lesson": 4
   },
   {
     "id": 302,
     "word": "満足",
     "reading": "まんぞく",
     "meaning": "puas",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 303,
     "word": "切る",
     "reading": "きる",
     "meaning": "memotong",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 304,
     "word": "焼く",
     "reading": "やく",
     "meaning": "memanggang / membakar",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 305,
     "word": "入れる",
     "reading": "いれる",
     "meaning": "memasukkan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 4
   },
   {
     "id": 306,
     "word": "自然",
     "reading": "しぜん",
     "meaning": "alam",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 307,
     "word": "交通",
     "reading": "こうつう",
     "meaning": "lalu lintas / transportasi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 308,
     "word": "船",
     "reading": "ふね",
     "meaning": "kapal",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 309,
     "word": "自転車",
     "reading": "じてんしゃ",
     "meaning": "sepeda",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 310,
     "word": "旅館",
     "reading": "りょかん",
     "meaning": "penginapan Jepang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 311,
     "word": "東京",
     "reading": "とうきょう",
     "meaning": "Tokyo",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 312,
     "word": "計画",
     "reading": "けいかく",
     "meaning": "rencana",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 313,
     "word": "遊ぶ",
     "reading": "あそぶ",
     "meaning": "bermain",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 314,
     "word": "調べる",
     "reading": "しらべる",
     "meaning": "memeriksa / mencari tahu",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 315,
     "word": "出発する",
     "reading": "しゅっぱつする",
     "meaning": "berangkat",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 5
   },
   {
     "id": 316,
     "word": "運転",
     "reading": "うんてん",
     "meaning": "mengemudi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 317,
     "word": "事故",
     "reading": "じこ",
     "meaning": "kecelakaan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 318,
     "word": "故障",
     "reading": "こしょう",
     "meaning": "kerusakan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 319,
@@ -2562,91 +2613,104 @@
     "reading": "していせき",
     "meaning": "kursi reservasi",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Tempat duduk yang sudah ditentukan, biasanya memiliki nomor kursi. Berbeda dengan 自由席（じゆうせき）, yaitu tempat duduk bebas."
+    "note": "Catatan tambahan: Tempat duduk yang sudah ditentukan, biasanya memiliki nomor kursi. Berbeda dengan 自由席（じゆうせき）, yaitu tempat duduk bebas.",
+    "lesson": 6
   },
   {
     "id": 320,
     "word": "週末",
     "reading": "しゅうまつ",
     "meaning": "akhir pekan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 321,
     "word": "絵",
     "reading": "え",
     "meaning": "gambar / lukisan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 322,
     "word": "空",
     "reading": "そら",
     "meaning": "langit",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 323,
     "word": "泳ぐ",
     "reading": "およぐ",
     "meaning": "berenang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 324,
     "word": "光る",
     "reading": "ひかる",
     "meaning": "bersinar",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 325,
     "word": "到着する",
     "reading": "とうちゃくする",
     "meaning": "tiba",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 6
   },
   {
     "id": 326,
     "word": "お知らせ",
     "reading": "おしらせ",
     "meaning": "pengumuman / pemberitahuan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 327,
     "word": "今月",
     "reading": "こんげつ",
     "meaning": "bulan ini",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 328,
     "word": "水道",
     "reading": "すいどう",
     "meaning": "air ledeng",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 329,
     "word": "工事",
     "reading": "こうじ",
     "meaning": "konstruksi / pekerjaan perbaikan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 330,
     "word": "広場",
     "reading": "ひろば",
     "meaning": "lapangan / alun-alun",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 331,
     "word": "場合",
     "reading": "ばあい",
     "meaning": "kasus / keadaan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 332,
@@ -2654,21 +2718,24 @@
     "reading": "ちゅうし",
     "meaning": "pembatalan",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Berarti menghentikan atau tidak melanjutkan kegiatan. Tidak selalu berarti pembatalan sebelum kegiatan dimulai."
+    "note": "Catatan tambahan: Berarti menghentikan atau tidak melanjutkan kegiatan. Tidak selalu berarti pembatalan sebelum kegiatan dimulai.",
+    "lesson": 7
   },
   {
     "id": 333,
     "word": "条件",
     "reading": "じょうけん",
     "meaning": "syarat / kondisi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 334,
     "word": "～以上",
     "reading": "～いじょう",
     "meaning": "... atau lebih",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 335,
@@ -2676,70 +2743,84 @@
     "reading": "あく・ひらく",
     "meaning": "terbuka / membuka",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: あく berarti terbuka atau menjadi terbuka. ひらく dapat berarti membuka atau mengadakan acara. Contoh: ドアが開く dan 会議を開く."
+    "note": "Catatan tambahan: あく berarti terbuka atau menjadi terbuka. ひらく dapat berarti membuka atau mengadakan acara. Contoh: ドアが開く dan 会議を開く.",
+    "lesson": 7,
+    "lessons": [
+      7,
+      13
+    ]
   },
   {
     "id": 336,
     "word": "生産する",
     "reading": "せいさんする",
     "meaning": "memproduksi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 7
   },
   {
     "id": 337,
     "word": "来年",
     "reading": "らいねん",
     "meaning": "tahun depan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 338,
     "word": "会場",
     "reading": "かいじょう",
     "meaning": "tempat acara",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 339,
     "word": "世界",
     "reading": "せかい",
     "meaning": "dunia",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 340,
     "word": "体験",
     "reading": "たいけん",
     "meaning": "pengalaman langsung",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 341,
     "word": "国際交流",
     "reading": "こくさいこうりゅう",
     "meaning": "pertukaran internasional",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 342,
     "word": "禁止",
     "reading": "きんし",
     "meaning": "larangan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 343,
     "word": "紙",
     "reading": "かみ",
     "meaning": "kertas",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 344,
     "word": "始まる",
     "reading": "はじまる",
     "meaning": "dimulai",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 8
   },
   {
     "id": 345,
@@ -2747,133 +2828,152 @@
     "reading": "もうしこむ",
     "meaning": "mendaftar",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Digunakan untuk mendaftar atau mengajukan permohonan. Contoh: イベントに申し込む = mendaftar acara."
+    "note": "Catatan tambahan: Digunakan untuk mendaftar atau mengajukan permohonan. Contoh: イベントに申し込む = mendaftar acara.",
+    "lesson": 8
   },
   {
     "id": 346,
     "word": "今年",
     "reading": "ことし",
     "meaning": "tahun ini",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 347,
     "word": "昨年",
     "reading": "さくねん",
     "meaning": "tahun lalu",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 348,
     "word": "毎年",
     "reading": "まいとし・まいねん",
     "meaning": "setiap tahun",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 349,
     "word": "文化",
     "reading": "ぶんか",
     "meaning": "budaya",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 350,
     "word": "祭り",
     "reading": "まつり",
     "meaning": "festival",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 351,
     "word": "正月",
     "reading": "しょうがつ",
     "meaning": "Tahun Baru Jepang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 352,
     "word": "～式",
     "reading": "～しき",
     "meaning": "upacara / gaya",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 353,
     "word": "大人",
     "reading": "おとな",
     "meaning": "orang dewasa",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 354,
     "word": "米",
     "reading": "こめ",
     "meaning": "beras",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 355,
     "word": "特別",
     "reading": "とくべつ",
     "meaning": "khusus / istimewa",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 9
   },
   {
     "id": 356,
     "word": "服",
     "reading": "ふく",
     "meaning": "pakaian",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 357,
     "word": "袋",
     "reading": "ふくろ",
     "meaning": "kantong / tas",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 358,
     "word": "自分",
     "reading": "じぶん",
     "meaning": "diri sendiri",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 359,
     "word": "店長",
     "reading": "てんちょう",
     "meaning": "kepala toko",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 360,
     "word": "全員",
     "reading": "ぜんいん",
     "meaning": "semua orang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 361,
     "word": "習慣",
     "reading": "しゅうかん",
     "meaning": "kebiasaan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 362,
     "word": "普通",
     "reading": "ふつう",
     "meaning": "biasa",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 363,
     "word": "暗い",
     "reading": "くらい",
     "meaning": "gelap",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 364,
@@ -2881,182 +2981,208 @@
     "reading": "おこる",
     "meaning": "marah",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Dapat berarti marah atau memarahi. Contoh: 先生に怒られる = dimarahi guru."
+    "note": "Catatan tambahan: Dapat berarti marah atau memarahi. Contoh: 先生に怒られる = dimarahi guru.",
+    "lesson": 10
   },
   {
     "id": 365,
     "word": "入院する",
     "reading": "にゅういんする",
     "meaning": "dirawat di rumah sakit",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 10
   },
   {
     "id": 366,
     "word": "色",
     "reading": "いろ",
     "meaning": "warna",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 367,
     "word": "赤",
     "reading": "あか",
     "meaning": "merah",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 368,
     "word": "青",
     "reading": "あお",
     "meaning": "biru",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 369,
     "word": "黒",
     "reading": "くろ",
     "meaning": "hitam",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 370,
     "word": "白",
     "reading": "しろ",
     "meaning": "putih",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 371,
     "word": "女性",
     "reading": "じょせい",
     "meaning": "perempuan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 372,
     "word": "男性",
     "reading": "だんせい",
     "meaning": "laki-laki",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 373,
     "word": "急に",
     "reading": "きゅうに",
     "meaning": "tiba-tiba",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 374,
     "word": "営業する",
     "reading": "えいぎょうする",
     "meaning": "beroperasi / menjalankan bisnis",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 375,
     "word": "案内する",
     "reading": "あんないする",
     "meaning": "memandu / memberi petunjuk",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 11
   },
   {
     "id": 376,
     "word": "商品",
     "reading": "しょうひん",
     "meaning": "produk / barang dagangan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 377,
     "word": "値段",
     "reading": "ねだん",
     "meaning": "harga",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 378,
     "word": "価格",
     "reading": "かかく",
     "meaning": "harga / nilai",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 379,
     "word": "消費税",
     "reading": "しょうひぜい",
     "meaning": "pajak konsumsi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 380,
     "word": "税別",
     "reading": "ぜいべつ",
     "meaning": "belum termasuk pajak",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 381,
     "word": "店員",
     "reading": "てんいん",
     "meaning": "pegawai toko",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 382,
     "word": "親切",
     "reading": "しんせつ",
     "meaning": "baik hati / ramah",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 383,
     "word": "重い",
     "reading": "おもい",
     "meaning": "berat",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 384,
     "word": "軽い",
     "reading": "かるい",
     "meaning": "ringan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 385,
     "word": "変わる",
     "reading": "かわる",
     "meaning": "berubah",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 12
   },
   {
     "id": 386,
     "word": "市",
     "reading": "し",
     "meaning": "kota (administrasi)",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 387,
     "word": "料金",
     "reading": "りょうきん",
     "meaning": "biaya / tarif",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 388,
     "word": "図書館",
     "reading": "としょかん",
     "meaning": "perpustakaan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 389,
     "word": "道具",
     "reading": "どうぐ",
     "meaning": "alat",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 390,
@@ -3064,14 +3190,16 @@
     "reading": "～てん",
     "meaning": "poin / buah (penilaian)",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Juga digunakan untuk menyatakan nilai atau skor. Contoh: 80点 = nilai 80."
+    "note": "Catatan tambahan: Juga digunakan untuk menyatakan nilai atau skor. Contoh: 80点 = nilai 80.",
+    "lesson": 13
   },
   {
     "id": 391,
     "word": "必要",
     "reading": "ひつよう",
     "meaning": "perlu",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 392,
@@ -3079,56 +3207,64 @@
     "reading": "かりる",
     "meaning": "meminjam",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Dapat berarti meminjam atau menyewa, tergantung konteks."
+    "note": "Catatan tambahan: Dapat berarti meminjam atau menyewa, tergantung konteks.",
+    "lesson": 13
   },
   {
     "id": 393,
     "word": "返す",
     "reading": "かえす",
     "meaning": "mengembalikan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 394,
     "word": "閉まる",
     "reading": "しまる",
     "meaning": "tertutup",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 395,
     "word": "利用する",
     "reading": "りようする",
     "meaning": "menggunakan / memanfaatkan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 13
   },
   {
     "id": 396,
     "word": "外国",
     "reading": "がいこく",
     "meaning": "negara asing",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 397,
     "word": "情報",
     "reading": "じょうほう",
     "meaning": "informasi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 398,
     "word": "相談",
     "reading": "そうだん",
     "meaning": "konsultasi / berdiskusi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 399,
     "word": "質問",
     "reading": "しつもん",
     "meaning": "pertanyaan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 400,
@@ -3136,63 +3272,72 @@
     "reading": "まどぐち",
     "meaning": "loket",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Bagian pelayanan untuk mengurus keperluan, misalnya loket pelayanan bank."
+    "note": "Catatan tambahan: Bagian pelayanan untuk mengurus keperluan, misalnya loket pelayanan bank.",
+    "lesson": 14
   },
   {
     "id": 401,
     "word": "郵便局",
     "reading": "ゆうびんきょく",
     "meaning": "kantor pos",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 402,
     "word": "近所",
     "reading": "きんじょ",
     "meaning": "lingkungan sekitar",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 403,
     "word": "自動",
     "reading": "じどう",
     "meaning": "otomatis",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 404,
     "word": "洗う",
     "reading": "あらう",
     "meaning": "mencuci",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 405,
     "word": "入力する",
     "reading": "にゅうりょくする",
     "meaning": "memasukkan data",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 14
   },
   {
     "id": 406,
     "word": "温度",
     "reading": "おんど",
     "meaning": "suhu",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 407,
     "word": "危険",
     "reading": "きけん",
     "meaning": "bahaya",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 408,
     "word": "～種類",
     "reading": "～しゅるい",
     "meaning": "... jenis",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 409,
@@ -3200,14 +3345,16 @@
     "reading": "けす",
     "meaning": "mematikan / menghapus",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Maknanya mengikuti objek: mematikan lampu, menghapus tulisan, atau memadamkan api."
+    "note": "Catatan tambahan: Maknanya mengikuti objek: mematikan lampu, menghapus tulisan, atau memadamkan api.",
+    "lesson": 15
   },
   {
     "id": 410,
     "word": "捨てる",
     "reading": "すてる",
     "meaning": "membuang",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 411,
@@ -3215,133 +3362,152 @@
     "reading": "だす",
     "meaning": "mengeluarkan / menyerahkan",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Dapat berarti mengeluarkan atau menyerahkan sesuatu. Contoh: ごみを出す = mengeluarkan sampah; 宿題を出す = menyerahkan tugas."
+    "note": "Catatan tambahan: Dapat berarti mengeluarkan atau menyerahkan sesuatu. Contoh: ごみを出す = mengeluarkan sampah; 宿題を出す = menyerahkan tugas.",
+    "lesson": 15
   },
   {
     "id": 412,
     "word": "分ける",
     "reading": "わける",
     "meaning": "memisahkan / membagi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 413,
     "word": "燃える",
     "reading": "もえる",
     "meaning": "terbakar",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 414,
     "word": "決める",
     "reading": "きめる",
     "meaning": "memutuskan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 415,
     "word": "設定する",
     "reading": "せっていする",
     "meaning": "mengatur / menetapkan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 15
   },
   {
     "id": 416,
     "word": "地震",
     "reading": "じしん",
     "meaning": "gempa bumi",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 417,
     "word": "台風",
     "reading": "たいふう",
     "meaning": "topan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 418,
     "word": "外",
     "reading": "そと",
     "meaning": "luar",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 419,
     "word": "声",
     "reading": "こえ",
     "meaning": "suara (manusia)",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 420,
     "word": "危ない",
     "reading": "あぶない",
     "meaning": "berbahaya",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 421,
     "word": "大切",
     "reading": "たいせつ",
     "meaning": "penting / berharga",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 422,
     "word": "心配",
     "reading": "しんぱい",
     "meaning": "khawatir",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 423,
     "word": "集まる",
     "reading": "あつまる",
     "meaning": "berkumpul",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 424,
     "word": "進む",
     "reading": "すすむ",
     "meaning": "maju",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 16
   },
   {
     "id": 425,
     "word": "最近",
     "reading": "さいきん",
     "meaning": "akhir-akhir ini",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 426,
     "word": "授業",
     "reading": "じゅぎょう",
     "meaning": "pelajaran / kelas",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 427,
     "word": "問題",
     "reading": "もんだい",
     "meaning": "masalah / soal",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 428,
     "word": "大変",
     "reading": "たいへん",
     "meaning": "berat / sulit",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 429,
     "word": "困る",
     "reading": "こまる",
     "meaning": "kesulitan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 430,
@@ -3349,35 +3515,40 @@
     "reading": "ちがう",
     "meaning": "berbeda / salah",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Dalam percakapan, juga digunakan untuk menyatakan bahwa sesuatu salah atau bukan seperti yang dimaksud."
+    "note": "Catatan tambahan: Dalam percakapan, juga digunakan untuk menyatakan bahwa sesuatu salah atau bukan seperti yang dimaksud.",
+    "lesson": 17
   },
   {
     "id": 431,
     "word": "慣れる",
     "reading": "なれる",
     "meaning": "terbiasa",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 432,
     "word": "増える",
     "reading": "ふえる",
     "meaning": "bertambah",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 433,
     "word": "笑う",
     "reading": "わらう",
     "meaning": "tertawa",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 434,
     "word": "苦労する",
     "reading": "くろうする",
     "meaning": "mengalami kesulitan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 17
   },
   {
     "id": 435,
@@ -3385,7 +3556,8 @@
     "reading": "きぼう",
     "meaning": "harapan",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Selain harapan, dapat berarti keinginan atau pilihan yang diinginkan."
+    "note": "Catatan tambahan: Selain harapan, dapat berarti keinginan atau pilihan yang diinginkan.",
+    "lesson": 18
   },
   {
     "id": 436,
@@ -3393,63 +3565,72 @@
     "reading": "ぼしゅう",
     "meaning": "perekrutan / lowongan",
     "level": "Shokyu 2",
-    "note": "Catatan tambahan: Berarti mencari atau menerima orang untuk bergabung, misalnya peserta kegiatan atau karyawan."
+    "note": "Catatan tambahan: Berarti mencari atau menerima orang untuk bergabung, misalnya peserta kegiatan atau karyawan.",
+    "lesson": 18
   },
   {
     "id": 437,
     "word": "特に",
     "reading": "とくに",
     "meaning": "terutama",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 438,
     "word": "住む",
     "reading": "すむ",
     "meaning": "tinggal",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 439,
     "word": "建てる",
     "reading": "たてる",
     "meaning": "membangun",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 440,
     "word": "続ける",
     "reading": "つづける",
     "meaning": "melanjutkan",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 441,
     "word": "考える",
     "reading": "かんがえる",
     "meaning": "berpikir",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 442,
     "word": "役に立つ",
     "reading": "やくにたつ",
     "meaning": "berguna",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 443,
     "word": "卒業する",
     "reading": "そつぎょうする",
     "meaning": "lulus sekolah",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 444,
     "word": "留学する",
     "reading": "りゅうがくする",
     "meaning": "belajar di luar negeri",
-    "level": "Shokyu 2"
+    "level": "Shokyu 2",
+    "lesson": 18
   },
   {
     "id": 450,
