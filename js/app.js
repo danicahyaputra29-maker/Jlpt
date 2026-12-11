@@ -40,14 +40,21 @@ function result(){var tot=0,ok=0,bad=[],h='<h2>Hasil '+S.lv+'</h2>',rev='';
  if(bad.length)h+=btn('Latih ulang soal yang salah ('+bad.length+')','retry','pri');
  show(h+btn('Kembali ke JLPT','jlptHome','jlpt-back')+'<h3>Pembahasan</h3>'+rev+btn('Kembali ke JLPT','jlptHome','jlpt-back')+'</main>')}
 
-var K={items:[],pool:[],i:0,shown:false,mode:'card',score:0,questions:[],answers:[],readingOpts:null,meaningOpts:null,selectedReading:null,selectedMeaning:null,currentId:null,level:'Semua'};
+var K={items:[],pool:[],i:0,shown:false,mode:'card',score:0,questions:[],answers:[],readingOpts:null,meaningOpts:null,selectedReading:null,selectedMeaning:null,currentId:null,level:'Semua',lesson:'Semua'};
 function kanjiHome(){var c={'Nyumon':0,'Shokyu 1':0,'Shokyu 2':0};K.items.forEach(function(x){c[x.level]=(c[x.level]||0)+1});
 var h='<section class="k-hero"><div class="k-eyebrow">IRODORI · JFT-BASIC</div><h1>Kanji & Kosakata</h1><p>Latih ingatan membaca dan memahami kosakata Jepang secara bertahap.</p><div class="k-total"><strong>'+K.items.length+'</strong><span>kosakata tersedia</span></div></section><div class="k-section-title"><h3>Pilih materi</h3><span>Materi belajar</span></div><div class="k-levels">';
 h+='<button class="k-level '+(K.level==='Semua'?'active':'')+'" data-a="klevel|Semua"><span>Semua tingkat</span><strong>'+K.items.length+'</strong></button>';
 Object.keys(c).forEach(function(x){h+='<button class="k-level '+(K.level===x?'active':'')+'" data-a="klevel|'+x+'"><span>'+x+'</span><strong>'+c[x]+'</strong></button>'});
-h+='</div><div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level)+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button><button class="k-mode" data-a="kstart|test"><span class="k-mode-icon">✓</span><strong>Tes pilihan ganda</strong><small>Uji hafalan dengan 10 soal acak.</small><span class="k-mode-link">Mulai tes →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
+h+='</div>';
+if(K.level==='Nyumon'){
+h+='<div class="k-section-title"><h3>Pilih bab Irodori</h3><span>入門 · 18 bab</span></div><div class="k-levels">';
+h+='<button class="k-level '+(K.lesson==='Semua'?'active':'')+'" data-a="klesson|Semua"><span>Semua Bab</span><strong>'+c.Nyumon+'</strong></button>';
+for(var n=1;n<=18;n++){var count=K.items.filter(function(x){return x.level==='Nyumon'&&x.lesson===n}).length;h+='<button class="k-level '+(K.lesson===n?'active':'')+'" data-a="klesson|'+n+'"><span>Bab '+n+'</span><strong>'+count+'</strong></button>'}
+h+='</div>';
+}
+h+='<div class="k-section-title"><h3>Mulai belajar</h3><span>'+(K.level==='Semua'?'Semua materi':K.level+(K.level==='Nyumon'?(K.lesson==='Semua'?' · Semua bab':' · Bab '+K.lesson):''))+'</span></div><div class="k-modes"><button class="k-mode" data-a="kstart|card"><span class="k-mode-icon">あ</span><strong>Flashcard</strong><small>Lihat kanji, tebak bacaan dan artinya.</small><span class="k-mode-link">Mulai belajar →</span></button><button class="k-mode" data-a="kstart|test"><span class="k-mode-icon">✓</span><strong>Tes pilihan ganda</strong><small>Uji hafalan dengan 10 soal acak.</small><span class="k-mode-link">Mulai tes →</span></button></div>'+btn('← Kembali ke beranda','home');show(h)}
 function kLoad(){return get('data/jft-kanji.json').then(function(a){K.items=a;K.pool=a.slice();kanjiHome()})}
-function kstart(mode){K.mode=mode;K.pool=shuffle(K.items.filter(function(x){return K.level==='Semua'||x.level===K.level}));K.i=0;K.shown=false;K.answers=[];if(mode==='test'){K.questions=K.pool.slice(0,Math.min(10,K.pool.length));ktest()}else kcard()}
+function kstart(mode){K.mode=mode;K.pool=shuffle(K.items.filter(function(x){return (K.level==='Semua'||x.level===K.level)&&(K.level!=='Nyumon'||K.lesson==='Semua'||x.lesson===K.lesson)}));K.i=0;K.shown=false;K.answers=[];if(mode==='test'){K.questions=K.pool.slice(0,Math.min(10,K.pool.length));ktest()}else kcard()}
 function kcard(){var x=K.pool[K.i];if(!x){kanjiHome();return}var pct=Math.round(K.i/K.pool.length*100);var h='<div class="bar"><b>Flashcard</b><button class="x" data-a="khome">✕</button></div><div class="k-progress-head"><span>'+x.level+'</span><strong>'+(K.i+1)+' / '+K.pool.length+'</strong></div><div class="k-progress"><i style="width:'+pct+'%"></i></div><div class="kanji-card"><span class="k-card-label">Apa arti kosakata ini?</span><div class="kanji-word">'+esc(x.word)+'</div>';
 if(K.shown){h+='<div class="kanji-answer"><span>'+esc((x.readings&&x.readings.length)?x.readings.join('・'):x.reading)+'</span><strong>'+esc(x.meaning)+'</strong>';if(typeof x.note==='string'&&x.note.trim())h+='<small class="kanji-note" style="display:block;width:100%;margin-top:12px;padding-top:10px;border-top:1px solid var(--ln);font-size:14px;line-height:1.5;color:var(--mut);font-weight:400;text-align:left">'+esc(x.note)+'</small>';h+='</div>';}h+='</div>';
 if(!K.shown)h+=btn('Tampilkan bacaan & arti','kreveal','pri');else h+='<div class="k-card-actions">'+btn('Sudah hafal','knext','pri')+btn('Belum hafal','kagain')+'</div>';
@@ -95,7 +102,8 @@ var A={
   h+='</main>';show(h+btn('← Kembali ke pilihan program','home','jlpt-back'))},
  kload:function(){kLoad().catch(function(){show('<p class="err">Gagal memuat data kanji.</p>'+btn('Kembali','home'))})},
  khome:function(){kanjiHome()},
- klevel:function(level){K.level=level;kanjiHome()},
+ klevel:function(level){K.level=level;K.lesson='Semua';kanjiHome()},
+ klesson:function(lesson){K.lesson=lesson==='Semua'?'Semua':+lesson;kanjiHome()},
  kstart:function(mode){kstart(mode)},
  kreveal:function(){K.shown=true;kcard()},
  knext:function(){K.i++;K.shown=false;kcard()},
