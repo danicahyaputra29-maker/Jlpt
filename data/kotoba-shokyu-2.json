@@ -7013,6 +7013,1622 @@
         "reading": "こじんれっすん",
         "indonesian": "kelas privat"
       }
+    ],
+    "15": [
+      {
+        "japanese": "消す（電気を消す）",
+        "reading": "けす（でんきをけす）",
+        "indonesian": "mematikan (cth: mematikan lampu)"
+      },
+      {
+        "japanese": "忘れずに",
+        "reading": "わすれずに",
+        "indonesian": "Jangan lupa (untuk) ～"
+      },
+      {
+        "japanese": "クールビズ",
+        "reading": "くーるびず",
+        "indonesian": "“Cool Biz” (gerakan Cool Business di Jepang)"
+      },
+      {
+        "japanese": "実施中",
+        "reading": "じっしちゅう",
+        "indonesian": "sedang berlangsung"
+      },
+      {
+        "japanese": "軽装",
+        "reading": "けいそう",
+        "indonesian": "pakaian ringan dan tipis"
+      },
+      {
+        "japanese": "ノー～（ノーネクタイ）",
+        "reading": "のー～（のーねくたい）",
+        "indonesian": "tanpa ～ (cth: tanpa dasi)"
+      },
+      {
+        "japanese": "設定",
+        "reading": "せってい",
+        "indonesian": "pengaturan; setelan"
+      },
+      {
+        "japanese": "ご理解とご協力のほど、よろしくお願いします",
+        "reading": "ごりかいとごきょうりょくのほど、よろしくおねがいします",
+        "indonesian": "Kami mohon pengertian dan kerja sama Anda sekalian. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "節電",
+        "reading": "せつでん",
+        "indonesian": "penghematan listrik"
+      },
+      {
+        "japanese": "両面印刷",
+        "reading": "りょうめんいんさつ",
+        "indonesian": "pencetakan dua sisi"
+      },
+      {
+        "japanese": "マイバッグ",
+        "reading": "まいばっぐ",
+        "indonesian": "my bag (tas belanja ramah lingkungan)"
+      },
+      {
+        "japanese": "レジ袋",
+        "reading": "れじぶくろ",
+        "indonesian": "tas belanja plastik sekali pakai"
+      },
+      {
+        "japanese": "有料化",
+        "reading": "ゆうりょうか",
+        "indonesian": "dikenakan biaya; berbayar"
+      },
+      {
+        "japanese": "持参",
+        "reading": "じさん",
+        "indonesian": "membawa"
+      },
+      {
+        "japanese": "環境",
+        "reading": "かんきょう",
+        "indonesian": "lingkungan"
+      },
+      {
+        "japanese": "エコ",
+        "reading": "えこ",
+        "indonesian": "ramah lingkungan"
+      },
+      {
+        "japanese": "節電する",
+        "reading": "せつでんする",
+        "indonesian": "menghemat listrik"
+      },
+      {
+        "japanese": "節水する",
+        "reading": "せっすいする",
+        "indonesian": "menghemat air"
+      },
+      {
+        "japanese": "紙",
+        "reading": "かみ",
+        "indonesian": "kertas"
+      },
+      {
+        "japanese": "節約する",
+        "reading": "せつやくする",
+        "indonesian": "menghemat; melakukan penghematan"
+      },
+      {
+        "japanese": "リサイクルする",
+        "reading": "りさいくるする",
+        "indonesian": "mendaur ulang"
+      },
+      {
+        "japanese": "ごみ",
+        "reading": "ごみ",
+        "indonesian": "sampah"
+      },
+      {
+        "japanese": "分別する",
+        "reading": "ぶんべつする",
+        "indonesian": "memilah"
+      },
+      {
+        "japanese": "減らす",
+        "reading": "へらす",
+        "indonesian": "mengurangi"
+      },
+      {
+        "japanese": "設定温度",
+        "reading": "せっていおんど",
+        "indonesian": "pengaturan / setelan temperatur"
+      },
+      {
+        "japanese": "下げる",
+        "reading": "さげる",
+        "indonesian": "menurunkan"
+      },
+      {
+        "japanese": "もったいない",
+        "reading": "もったいない",
+        "indonesian": "mubazir"
+      },
+      {
+        "japanese": "缶",
+        "reading": "かん",
+        "indonesian": "kaleng"
+      },
+      {
+        "japanese": "まとめる",
+        "reading": "まとめる",
+        "indonesian": "dikumpulkan; mengumpulkan"
+      },
+      {
+        "japanese": "出す（水を出す）",
+        "reading": "だす（みずをだす）",
+        "indonesian": "mengalirkan (air); membuka (keran)"
+      },
+      {
+        "japanese": "洗剤",
+        "reading": "せんざい",
+        "indonesian": "detergen; sabun pembersih"
+      },
+      {
+        "japanese": "止める（水を止める）",
+        "reading": "とめる（みずをとめる）",
+        "indonesian": "mematikan (air); menutup (keran)"
+      },
+      {
+        "japanese": "すすぐ",
+        "reading": "すすぐ",
+        "indonesian": "membilas"
+      },
+      {
+        "japanese": "ストロー",
+        "reading": "すとろー",
+        "indonesian": "sedotan"
+      },
+      {
+        "japanese": "マイ～（マイストロー）",
+        "reading": "まい～（まいすとろー）",
+        "indonesian": "my ～; ～ pribadi (cth: sedotan pribadi)"
+      },
+      {
+        "japanese": "持ち歩く",
+        "reading": "もちあるく",
+        "indonesian": "membawa"
+      },
+      {
+        "japanese": "マイボトル",
+        "reading": "まいぼとる",
+        "indonesian": "botol pribadi"
+      },
+      {
+        "japanese": "ペットボトル",
+        "reading": "ぺっとぼとる",
+        "indonesian": "botol plastik"
+      },
+      {
+        "japanese": "資源",
+        "reading": "しげん",
+        "indonesian": "dapat didaur ulang"
+      },
+      {
+        "japanese": "分け方",
+        "reading": "わけかた",
+        "indonesian": "cara memilah / memisahkan"
+      },
+      {
+        "japanese": "出し方",
+        "reading": "だしかた",
+        "indonesian": "cara membuang"
+      },
+      {
+        "japanese": "集積所",
+        "reading": "しゅうせきじょ",
+        "indonesian": "titik pengumpulan"
+      },
+      {
+        "japanese": "収集日",
+        "reading": "しゅうしゅうび",
+        "indonesian": "hari pengumpulan"
+      },
+      {
+        "japanese": "資源ごみ",
+        "reading": "しげんごみ",
+        "indonesian": "sampah yang dapat didaur ulang"
+      },
+      {
+        "japanese": "～種類（4種類）",
+        "reading": "～しゅるい（よんしゅるい）",
+        "indonesian": "～ jenis (cth: 4 jenis)"
+      },
+      {
+        "japanese": "分ける",
+        "reading": "わける",
+        "indonesian": "memilah; membagi"
+      },
+      {
+        "japanese": "ひも",
+        "reading": "ひも",
+        "indonesian": "tali"
+      },
+      {
+        "japanese": "しばる",
+        "reading": "しばる",
+        "indonesian": "mengikat"
+      },
+      {
+        "japanese": "新聞",
+        "reading": "しんぶん",
+        "indonesian": "koran"
+      },
+      {
+        "japanese": "雑誌",
+        "reading": "ざっし",
+        "indonesian": "majalah"
+      },
+      {
+        "japanese": "中身",
+        "reading": "なかみ",
+        "indonesian": "isi"
+      },
+      {
+        "japanese": "びん",
+        "reading": "びん",
+        "indonesian": "botol kaca"
+      },
+      {
+        "japanese": "キャップ",
+        "reading": "きゃっぷ",
+        "indonesian": "tutup botol plastik"
+      },
+      {
+        "japanese": "ラベル",
+        "reading": "らべる",
+        "indonesian": "label"
+      },
+      {
+        "japanese": "つぶす",
+        "reading": "つぶす",
+        "indonesian": "menghancurkan"
+      },
+      {
+        "japanese": "紙パック",
+        "reading": "かみぱっく",
+        "indonesian": "kemasan minuman karton"
+      },
+      {
+        "japanese": "切り開く",
+        "reading": "きりひらく",
+        "indonesian": "memotong terbuka"
+      },
+      {
+        "japanese": "食品トレイ",
+        "reading": "しょくひんとれい",
+        "indonesian": "nampan makanan"
+      },
+      {
+        "japanese": "可燃ごみ",
+        "reading": "かねんごみ",
+        "indonesian": "sampah yang dapat dibakar"
+      },
+      {
+        "japanese": "生ごみ",
+        "reading": "なまごみ",
+        "indonesian": "sampah sisa makanan"
+      },
+      {
+        "japanese": "水を切る",
+        "reading": "みずをきる",
+        "indonesian": "dikeringkan; mengeringkan"
+      },
+      {
+        "japanese": "布",
+        "reading": "ぬの",
+        "indonesian": "kain"
+      },
+      {
+        "japanese": "しみこませる",
+        "reading": "しみこませる",
+        "indonesian": "dibiarkan terendam; diserap"
+      },
+      {
+        "japanese": "固める",
+        "reading": "かためる",
+        "indonesian": "dipadatkan"
+      },
+      {
+        "japanese": "プラスチック",
+        "reading": "ぷらすちっく",
+        "indonesian": "plastik"
+      },
+      {
+        "japanese": "再生（する）",
+        "reading": "さいせい（する）",
+        "indonesian": "mendaur ulang"
+      },
+      {
+        "japanese": "少量",
+        "reading": "しょうりょう",
+        "indonesian": "jumlah kecil"
+      },
+      {
+        "japanese": "植木",
+        "reading": "うえき",
+        "indonesian": "tanaman"
+      },
+      {
+        "japanese": "枝",
+        "reading": "えだ",
+        "indonesian": "cabang"
+      },
+      {
+        "japanese": "葉",
+        "reading": "は",
+        "indonesian": "daun"
+      },
+      {
+        "japanese": "使い古し",
+        "reading": "つかいふるし",
+        "indonesian": "bekas"
+      },
+      {
+        "japanese": "凝固剤",
+        "reading": "ぎょうこざい",
+        "indonesian": "zat pemadat (sering digunakan untuk memadatkan minyak goreng bekas sebelum dibuang)"
+      },
+      {
+        "japanese": "ビニール",
+        "reading": "びにーる",
+        "indonesian": "vinil"
+      },
+      {
+        "japanese": "～類（ビニール類）",
+        "reading": "～るい（びにーるるい）",
+        "indonesian": "berjenis ～ (cth: berjenis vinil)"
+      },
+      {
+        "japanese": "ラップ",
+        "reading": "らっぷ",
+        "indonesian": "plastik pembungkus"
+      },
+      {
+        "japanese": "容器",
+        "reading": "ようき",
+        "indonesian": "wadah"
+      },
+      {
+        "japanese": "発泡スチロール",
+        "reading": "はっぽうすちろーる",
+        "indonesian": "styrofoam / gabus sintetis"
+      },
+      {
+        "japanese": "不燃ごみ",
+        "reading": "ふねんごみ",
+        "indonesian": "sampah yang tidak dapat dibakar"
+      },
+      {
+        "japanese": "割れる",
+        "reading": "われる",
+        "indonesian": "pecah"
+      },
+      {
+        "japanese": "包む",
+        "reading": "つつむ",
+        "indonesian": "membungkus"
+      },
+      {
+        "japanese": "危険",
+        "reading": "きけん",
+        "indonesian": "berbahaya; bahaya"
+      },
+      {
+        "japanese": "乾電池",
+        "reading": "かんでんち",
+        "indonesian": "baterai kering"
+      },
+      {
+        "japanese": "刃物",
+        "reading": "はもの",
+        "indonesian": "pisau; benda tajam"
+      },
+      {
+        "japanese": "ガラス",
+        "reading": "がらす",
+        "indonesian": "gelas"
+      },
+      {
+        "japanese": "陶磁器",
+        "reading": "とうじき",
+        "indonesian": "porselen; keramik"
+      },
+      {
+        "japanese": "電球",
+        "reading": "でんきゅう",
+        "indonesian": "bohlam"
+      },
+      {
+        "japanese": "アルミ製品",
+        "reading": "あるみせいひん",
+        "indonesian": "benda berbahan alumunium"
+      },
+      {
+        "japanese": "金属",
+        "reading": "きんぞく",
+        "indonesian": "logam"
+      },
+      {
+        "japanese": "家電製品",
+        "reading": "かでんせいひん",
+        "indonesian": "peralatan elektronik rumah tangga"
+      },
+      {
+        "japanese": "粗大ごみ",
+        "reading": "そだいごみ",
+        "indonesian": "sampah ukuran besar"
+      },
+      {
+        "japanese": "家具",
+        "reading": "かぐ",
+        "indonesian": "furnitur; mebel; perabot rumah tangga"
+      },
+      {
+        "japanese": "寝具",
+        "reading": "しんぐ",
+        "indonesian": "peralatan untuk tidur"
+      },
+      {
+        "japanese": "牛乳パック",
+        "reading": "ぎゅうにゅうぱっく",
+        "indonesian": "karton kemasan susu"
+      },
+      {
+        "japanese": "使い切る",
+        "reading": "つかいきる",
+        "indonesian": "menghabiskan; habis digunakan"
+      },
+      {
+        "japanese": "燃える（燃えるごみ）",
+        "reading": "もえる（もえるごみ）",
+        "indonesian": "dapat dibakar (cth: sampah yang dapat dibakar)"
+      },
+      {
+        "japanese": "取る",
+        "reading": "とる",
+        "indonesian": "dilepas"
+      },
+      {
+        "japanese": "出す（ごみを出す）",
+        "reading": "だす（ごみをだす）",
+        "indonesian": "membuang (cth: membuang sampah)"
+      },
+      {
+        "japanese": "粗大ごみ受付センター",
+        "reading": "そだいごみうけつけせんたー",
+        "indonesian": "pusat penerimaan sampah ukuran besar"
+      },
+      {
+        "japanese": "大きさ",
+        "reading": "おおきさ",
+        "indonesian": "ukuran; besarnya"
+      },
+      {
+        "japanese": "シール",
+        "reading": "しーる",
+        "indonesian": "stiker"
+      },
+      {
+        "japanese": "貼る",
+        "reading": "はる",
+        "indonesian": "menempel"
+      }
+    ],
+    "16": [
+      {
+        "japanese": "災害",
+        "reading": "さいがい",
+        "indonesian": "bencana"
+      },
+      {
+        "japanese": "台風",
+        "reading": "たいふう",
+        "indonesian": "angin topan"
+      },
+      {
+        "japanese": "地震",
+        "reading": "じしん",
+        "indonesian": "gempa bumi"
+      },
+      {
+        "japanese": "火事",
+        "reading": "かじ",
+        "indonesian": "kebakaran"
+      },
+      {
+        "japanese": "火災",
+        "reading": "かさい",
+        "indonesian": "kebakaran"
+      },
+      {
+        "japanese": "大雪",
+        "reading": "おおゆき",
+        "indonesian": "salju lebat"
+      },
+      {
+        "japanese": "津波",
+        "reading": "つなみ",
+        "indonesian": "tsunami"
+      },
+      {
+        "japanese": "起こる（地震が起こる）",
+        "reading": "おこる（じしんがおこる）",
+        "indonesian": "terjadi (cth: terjadi gempa bumi)"
+      },
+      {
+        "japanese": "揺れる",
+        "reading": "ゆれる",
+        "indonesian": "bergetar; bergoncang"
+      },
+      {
+        "japanese": "火事になる",
+        "reading": "かじになる",
+        "indonesian": "berubah menjadi kebakaran"
+      },
+      {
+        "japanese": "火が出る",
+        "reading": "ひがでる",
+        "indonesian": "terbakar"
+      },
+      {
+        "japanese": "積もる（雪が積もる）",
+        "reading": "つもる（ゆきがつもる）",
+        "indonesian": "menumpuk (cth: salju menumpuk)"
+      },
+      {
+        "japanese": "ニュース",
+        "reading": "にゅーす",
+        "indonesian": "berita"
+      },
+      {
+        "japanese": "緊急速報",
+        "reading": "きんきゅうそくほう",
+        "indonesian": "laporan darurat"
+      },
+      {
+        "japanese": "避難する",
+        "reading": "ひなんする",
+        "indonesian": "mengungsi; evakuasi"
+      },
+      {
+        "japanese": "倒れる",
+        "reading": "たおれる",
+        "indonesian": "jatuh"
+      },
+      {
+        "japanese": "離れる",
+        "reading": "はなれる",
+        "indonesian": "menjauh"
+      },
+      {
+        "japanese": "近づく",
+        "reading": "ちかづく",
+        "indonesian": "mendekati"
+      },
+      {
+        "japanese": "隠れる",
+        "reading": "かくれる",
+        "indonesian": "berlindung; bersembunyi"
+      },
+      {
+        "japanese": "あわてる",
+        "reading": "あわてる",
+        "indonesian": "panik"
+      },
+      {
+        "japanese": "落ち着く",
+        "reading": "おちつく",
+        "indonesian": "tenang"
+      },
+      {
+        "japanese": "行動する",
+        "reading": "こうどうする",
+        "indonesian": "bertindak"
+      },
+      {
+        "japanese": "出る（外に出る）",
+        "reading": "でる（そとにでる）",
+        "indonesian": "keluar; pergi ke luar"
+      },
+      {
+        "japanese": "最新",
+        "reading": "さいしん",
+        "indonesian": "terbaru"
+      },
+      {
+        "japanese": "確認する",
+        "reading": "かくにんする",
+        "indonesian": "mengecek"
+      },
+      {
+        "japanese": "海岸",
+        "reading": "かいがん",
+        "indonesian": "pantai; pesisir"
+      },
+      {
+        "japanese": "上陸する",
+        "reading": "じょうりくする",
+        "indonesian": "mencapai daratan"
+      },
+      {
+        "japanese": "非常に",
+        "reading": "ひじょうに",
+        "indonesian": "sangat"
+      },
+      {
+        "japanese": "激しい",
+        "reading": "はげしい",
+        "indonesian": "kuat"
+      },
+      {
+        "japanese": "様子",
+        "reading": "ようす",
+        "indonesian": "kondisi; keadaan"
+      },
+      {
+        "japanese": "絶対に",
+        "reading": "ぜったいに",
+        "indonesian": "apapun yang terjadi"
+      },
+      {
+        "japanese": "やめる",
+        "reading": "やめる",
+        "indonesian": "menghentikan; berhenti"
+      },
+      {
+        "japanese": "安全（な）",
+        "reading": "あんぜん（な）",
+        "indonesian": "aman"
+      },
+      {
+        "japanese": "～から～にかけて",
+        "reading": "～から～にかけて",
+        "indonesian": "dari ～ sampai ～"
+      },
+      {
+        "japanese": "関東（地方）",
+        "reading": "かんとう（ちほう）",
+        "indonesian": "wilayah Kanto"
+      },
+      {
+        "japanese": "見込み",
+        "reading": "みこみ",
+        "indonesian": "diperkirakan; perkiraan"
+      },
+      {
+        "japanese": "伊豆諸島",
+        "reading": "いずしょとう",
+        "indonesian": "Kepulauan Izu"
+      },
+      {
+        "japanese": "東海",
+        "reading": "とうかい",
+        "indonesian": "wilayah Tokai"
+      },
+      {
+        "japanese": "局地的に",
+        "reading": "きょくちてきに",
+        "indonesian": "di daerah tertentu"
+      },
+      {
+        "japanese": "係員",
+        "reading": "かかりいん",
+        "indonesian": "petugas"
+      },
+      {
+        "japanese": "指示",
+        "reading": "しじ",
+        "indonesian": "instruksi"
+      },
+      {
+        "japanese": "従う（指示に従う）",
+        "reading": "したがう（しじにしたがう）",
+        "indonesian": "mematuhi (cth: mematuhi instruksi)"
+      },
+      {
+        "japanese": "年寄り／お年寄り",
+        "reading": "としより／おとしより",
+        "indonesian": "lansia"
+      },
+      {
+        "japanese": "優先",
+        "reading": "ゆうせん",
+        "indonesian": "diutamakan; diprioritaskan"
+      },
+      {
+        "japanese": "揺れ",
+        "reading": "ゆれ",
+        "indonesian": "getaran; goncangan"
+      },
+      {
+        "japanese": "警戒する",
+        "reading": "けいかいする",
+        "indonesian": "mewaspadai"
+      },
+      {
+        "japanese": "守る（身を守る）",
+        "reading": "まもる（みをまもる）",
+        "indonesian": "melindungi (cth: melindungi diri)"
+      },
+      {
+        "japanese": "家具",
+        "reading": "かぐ",
+        "indonesian": "furnitur; mebel"
+      },
+      {
+        "japanese": "震源",
+        "reading": "しんげん",
+        "indonesian": "pusat gempa"
+      },
+      {
+        "japanese": "海底",
+        "reading": "かいてい",
+        "indonesian": "dasar laut"
+      },
+      {
+        "japanese": "～のおそれがある",
+        "reading": "～のおそれがある",
+        "indonesian": "dikhawatirkan adanya ～"
+      },
+      {
+        "japanese": "緊急地震速報",
+        "reading": "きんきゅうじしんそくほう",
+        "indonesian": "peringatan dini gempa bumi"
+      },
+      {
+        "japanese": "滋賀",
+        "reading": "しが",
+        "indonesian": "Shiga"
+      },
+      {
+        "japanese": "兵庫",
+        "reading": "ひょうご",
+        "indonesian": "Hyogo"
+      },
+      {
+        "japanese": "福井",
+        "reading": "ふくい",
+        "indonesian": "Fukui"
+      },
+      {
+        "japanese": "三重",
+        "reading": "みえ",
+        "indonesian": "Mie"
+      },
+      {
+        "japanese": "和歌山",
+        "reading": "わかやま",
+        "indonesian": "Wakayama"
+      },
+      {
+        "japanese": "香川",
+        "reading": "かがわ",
+        "indonesian": "Kagawa"
+      },
+      {
+        "japanese": "近畿地方",
+        "reading": "きんきちほう",
+        "indonesian": "wilayah Kinki"
+      },
+      {
+        "japanese": "感じる",
+        "reading": "かんじる",
+        "indonesian": "merasakan"
+      },
+      {
+        "japanese": "防災訓練",
+        "reading": "ぼうさいくんれん",
+        "indonesian": "latihan mitigasi bencana"
+      },
+      {
+        "japanese": "避難訓練",
+        "reading": "ひなんくんれん",
+        "indonesian": "latihan evakuasi"
+      },
+      {
+        "japanese": "防災頭巾",
+        "reading": "ぼうさいずきん",
+        "indonesian": "tudung pelindung kepala saat bencana"
+      },
+      {
+        "japanese": "ヘルメット",
+        "reading": "へるめっと",
+        "indonesian": "helm"
+      },
+      {
+        "japanese": "かぶる（ヘルメットをかぶる）",
+        "reading": "かぶる（へるめっとをかぶる）",
+        "indonesian": "memakai (untuk bagian kepala) (cth: memakai helm)"
+      },
+      {
+        "japanese": "ドア",
+        "reading": "どあ",
+        "indonesian": "pintu"
+      },
+      {
+        "japanese": "開ける",
+        "reading": "あける",
+        "indonesian": "membuka"
+      },
+      {
+        "japanese": "火",
+        "reading": "ひ",
+        "indonesian": "api"
+      },
+      {
+        "japanese": "消す（火を消す）",
+        "reading": "けす（ひをけす）",
+        "indonesian": "memadamkan; mematikan (cth: memadamkan api)"
+      },
+      {
+        "japanese": "消火する",
+        "reading": "しょうかする",
+        "indonesian": "memadamkan api"
+      },
+      {
+        "japanese": "消防署",
+        "reading": "しょうぼうしょ",
+        "indonesian": "pemadam kebakaran"
+      },
+      {
+        "japanese": "119番",
+        "reading": "ひゃくじゅうきゅうばん",
+        "indonesian": "nomor telepon darurat 119 untuk pemadam kebakaran"
+      },
+      {
+        "japanese": "集まる",
+        "reading": "あつまる",
+        "indonesian": "berkumpul"
+      },
+      {
+        "japanese": "並ぶ",
+        "reading": "ならぶ",
+        "indonesian": "berbaris"
+      },
+      {
+        "japanese": "点呼する",
+        "reading": "てんこする",
+        "indonesian": "mengabsen"
+      },
+      {
+        "japanese": "報告する",
+        "reading": "ほうこくする",
+        "indonesian": "melaporkan"
+      },
+      {
+        "japanese": "知らせる",
+        "reading": "しらせる",
+        "indonesian": "menginformasikan"
+      },
+      {
+        "japanese": "姿勢",
+        "reading": "しせい",
+        "indonesian": "postur / posisi tubuh"
+      },
+      {
+        "japanese": "低くする",
+        "reading": "ひくくする",
+        "indonesian": "merendahkan"
+      },
+      {
+        "japanese": "しゃがむ",
+        "reading": "しゃがむ",
+        "indonesian": "berjongkok"
+      },
+      {
+        "japanese": "ハンカチ",
+        "reading": "はんかち",
+        "indonesian": "saputangan"
+      },
+      {
+        "japanese": "口に当てる",
+        "reading": "くちにあてる",
+        "indonesian": "menutupi bagian mulut"
+      },
+      {
+        "japanese": "火災報知器",
+        "reading": "かさいほうちき",
+        "indonesian": "alarm kebakaran"
+      },
+      {
+        "japanese": "鳴る",
+        "reading": "なる",
+        "indonesian": "berbunyi; berdering"
+      },
+      {
+        "japanese": "震度",
+        "reading": "しんど",
+        "indonesian": "intensitas seismik gempa"
+      },
+      {
+        "japanese": "おさまる（揺れがおさまる）",
+        "reading": "おさまる（ゆれがおさまる）",
+        "indonesian": "reda; berhenti (cth: getaran berhenti)"
+      },
+      {
+        "japanese": "避難",
+        "reading": "ひなん",
+        "indonesian": "evakuasi"
+      },
+      {
+        "japanese": "開始する",
+        "reading": "かいしする",
+        "indonesian": "mulai"
+      },
+      {
+        "japanese": "中庭",
+        "reading": "なかにわ",
+        "indonesian": "taman gedung"
+      },
+      {
+        "japanese": "～ごと（チームごと）",
+        "reading": "～ごと（ちーむごと）",
+        "indonesian": "tiap ～ (cth: tiap tim)"
+      },
+      {
+        "japanese": "初期消火",
+        "reading": "しょきしょうか",
+        "indonesian": "memadamkam api pada tahap awal"
+      },
+      {
+        "japanese": "消火器",
+        "reading": "しょうかき",
+        "indonesian": "alat pemadam api"
+      },
+      {
+        "japanese": "逃げ遅れる",
+        "reading": "にげおくれる",
+        "indonesian": "terlambat evakuasi"
+      },
+      {
+        "japanese": "一つ一つ",
+        "reading": "ひとつひとつ",
+        "indonesian": "satu per satu"
+      },
+      {
+        "japanese": "見て回る",
+        "reading": "みてまわる",
+        "indonesian": "berkeliling memeriksa"
+      },
+      {
+        "japanese": "煙体験",
+        "reading": "けむりたいけん",
+        "indonesian": "simulasi kondisi berasap"
+      },
+      {
+        "japanese": "煙",
+        "reading": "けむり",
+        "indonesian": "asap"
+      },
+      {
+        "japanese": "充満する",
+        "reading": "じゅうまんする",
+        "indonesian": "terisi"
+      },
+      {
+        "japanese": "逃げる",
+        "reading": "にげる",
+        "indonesian": "melarikan diri"
+      },
+      {
+        "japanese": "進む",
+        "reading": "すすむ",
+        "indonesian": "maju"
+      },
+      {
+        "japanese": "注意点",
+        "reading": "ちゅういてん",
+        "indonesian": "hal yang perlu diperhatikan"
+      },
+      {
+        "japanese": "吸う（煙を吸う）",
+        "reading": "すう（けむりをすう）",
+        "indonesian": "mengisap (cth: mengisap asap)"
+      },
+      {
+        "japanese": "声",
+        "reading": "こえ",
+        "indonesian": "suara; panggil"
+      },
+      {
+        "japanese": "声をかけ合う",
+        "reading": "こえをかけあう",
+        "indonesian": "saling berbicara satu sama lain; saling memanggil satu sama lain"
+      },
+      {
+        "japanese": "床",
+        "reading": "ゆか",
+        "indonesian": "lantai"
+      },
+      {
+        "japanese": "安全ピン",
+        "reading": "あんぜんぴん",
+        "indonesian": "pin pengaman"
+      },
+      {
+        "japanese": "レバー",
+        "reading": "ればー",
+        "indonesian": "tuas"
+      },
+      {
+        "japanese": "ホース",
+        "reading": "ほーす",
+        "indonesian": "selang"
+      },
+      {
+        "japanese": "抜く",
+        "reading": "ぬく",
+        "indonesian": "menarik; melepas"
+      },
+      {
+        "japanese": "先",
+        "reading": "さき",
+        "indonesian": "ujung"
+      },
+      {
+        "japanese": "向ける",
+        "reading": "むける",
+        "indonesian": "menghadap; mengarahkan"
+      },
+      {
+        "japanese": "途中",
+        "reading": "とちゅう",
+        "indonesian": "tengah"
+      },
+      {
+        "japanese": "握る",
+        "reading": "にぎる",
+        "indonesian": "menggenggam"
+      },
+      {
+        "japanese": "噴射する",
+        "reading": "ふんしゃする",
+        "indonesian": "menyemprotkan"
+      },
+      {
+        "japanese": "左右",
+        "reading": "さゆう",
+        "indonesian": "kiri dan kanan"
+      },
+      {
+        "japanese": "狙う",
+        "reading": "ねらう",
+        "indonesian": "membidik; mengarahkan"
+      },
+      {
+        "japanese": "消える",
+        "reading": "きえる",
+        "indonesian": "padam"
+      },
+      {
+        "japanese": "～m（4m）",
+        "reading": "～めーとる（よんめーとる）",
+        "indonesian": "～ meter (cth: 4 meter)"
+      },
+      {
+        "japanese": "～秒（20秒）",
+        "reading": "～びょう（にじゅうびょう）",
+        "indonesian": "～ detik (cth: 20 detik)"
+      },
+      {
+        "japanese": "感じる",
+        "reading": "かんじる",
+        "indonesian": "merasa; merasakan"
+      },
+      {
+        "japanese": "落ちる",
+        "reading": "おちる",
+        "indonesian": "jatuh; roboh"
+      },
+      {
+        "japanese": "ゆがむ",
+        "reading": "ゆがむ",
+        "indonesian": "miring (gedung; bangunan); melengkung"
+      },
+      {
+        "japanese": "無理をする",
+        "reading": "むりをする",
+        "indonesian": "memaksakan diri"
+      },
+      {
+        "japanese": "ガスコンロ",
+        "reading": "がすこんろ",
+        "indonesian": "kompor gas"
+      },
+      {
+        "japanese": "～必要がある／ない",
+        "reading": "～ひつようがある／ない",
+        "indonesian": "perlu / tidak perlu untuk ～"
+      },
+      {
+        "japanese": "天井",
+        "reading": "てんじょう",
+        "indonesian": "atap; langit-langit; plafon"
+      },
+      {
+        "japanese": "届く",
+        "reading": "とどく",
+        "indonesian": "sampai; mencapai"
+      },
+      {
+        "japanese": "危ない",
+        "reading": "あぶない",
+        "indonesian": "berbahaya"
+      },
+      {
+        "japanese": "町中",
+        "reading": "まちなか",
+        "indonesian": "di jalan; di kota"
+      },
+      {
+        "japanese": "屋外",
+        "reading": "おくがい",
+        "indonesian": "di luar ruangan"
+      },
+      {
+        "japanese": "ガラス",
+        "reading": "がらす",
+        "indonesian": "kaca"
+      },
+      {
+        "japanese": "影響",
+        "reading": "えいきょう",
+        "indonesian": "dampak"
+      },
+      {
+        "japanese": "断水する",
+        "reading": "だんすいする",
+        "indonesian": "pemadaman air"
+      },
+      {
+        "japanese": "止まる（水が止まる）",
+        "reading": "とまる（みずがとまる）",
+        "indonesian": "berhenti (cth: air berhenti / air tidak keluar)"
+      },
+      {
+        "japanese": "停電する",
+        "reading": "ていでんする",
+        "indonesian": "pemadaman listrik"
+      },
+      {
+        "japanese": "電気",
+        "reading": "でんき",
+        "indonesian": "listrik; lampu"
+      },
+      {
+        "japanese": "ガス",
+        "reading": "がす",
+        "indonesian": "gas"
+      },
+      {
+        "japanese": "通行止め",
+        "reading": "つうこうどめ",
+        "indonesian": "jalan tertutup"
+      },
+      {
+        "japanese": "避難所",
+        "reading": "ひなんじょ",
+        "indonesian": "tempat evakuasi"
+      },
+      {
+        "japanese": "給水車",
+        "reading": "きゅうすいしゃ",
+        "indonesian": "truk tangki air"
+      },
+      {
+        "japanese": "炊き出し",
+        "reading": "たきだし",
+        "indonesian": "distribusi makanan darurat; dapur umum"
+      },
+      {
+        "japanese": "必要（な）",
+        "reading": "ひつよう（な）",
+        "indonesian": "diperlukan"
+      },
+      {
+        "japanese": "水",
+        "reading": "みず",
+        "indonesian": "air"
+      },
+      {
+        "japanese": "非常食",
+        "reading": "ひじょうしょく",
+        "indonesian": "makanan darurat"
+      },
+      {
+        "japanese": "懐中電灯",
+        "reading": "かいちゅうでんとう",
+        "indonesian": "senter"
+      },
+      {
+        "japanese": "ろうそく",
+        "reading": "ろうそく",
+        "indonesian": "lilin"
+      },
+      {
+        "japanese": "ラジオ",
+        "reading": "らじお",
+        "indonesian": "radio"
+      },
+      {
+        "japanese": "毛布",
+        "reading": "もうふ",
+        "indonesian": "selimut"
+      },
+      {
+        "japanese": "寝袋",
+        "reading": "ねぶくろ",
+        "indonesian": "kantong tidur"
+      },
+      {
+        "japanese": "ポリタンク",
+        "reading": "ぽりたんく",
+        "indonesian": "tangki / wadah plastik"
+      },
+      {
+        "japanese": "充電（する）",
+        "reading": "じゅうでん（する）",
+        "indonesian": "mengecas; mengisi daya"
+      },
+      {
+        "japanese": "小学校",
+        "reading": "しょうがっこう",
+        "indonesian": "sekolah dasar (SD)"
+      },
+      {
+        "japanese": "総合福祉センター",
+        "reading": "そうごうふくしせんたー",
+        "indonesian": "pusat kesejahteraan sosial"
+      },
+      {
+        "japanese": "ショップ",
+        "reading": "しょっぷ",
+        "indonesian": "toko"
+      },
+      {
+        "japanese": "今回",
+        "reading": "こんかい",
+        "indonesian": "kali ini"
+      },
+      {
+        "japanese": "レベル",
+        "reading": "れべる",
+        "indonesian": "level; tingkat"
+      },
+      {
+        "japanese": "一人暮らし",
+        "reading": "ひとりぐらし",
+        "indonesian": "hidup; tinggal sendiri"
+      },
+      {
+        "japanese": "戻る",
+        "reading": "もどる",
+        "indonesian": "kembali"
+      },
+      {
+        "japanese": "早め",
+        "reading": "はやめ",
+        "indonesian": "lebih awal"
+      },
+      {
+        "japanese": "続く",
+        "reading": "つづく",
+        "indonesian": "berlanjut"
+      },
+      {
+        "japanese": "容器",
+        "reading": "ようき",
+        "indonesian": "wadah"
+      },
+      {
+        "japanese": "仮設",
+        "reading": "かせつ",
+        "indonesian": "sementara"
+      },
+      {
+        "japanese": "力",
+        "reading": "ちから",
+        "indonesian": "tenaga; kekuatan"
+      },
+      {
+        "japanese": "持ち出す",
+        "reading": "もちだす",
+        "indonesian": "membawa keluar"
+      },
+      {
+        "japanese": "賞味期限",
+        "reading": "しょうみきげん",
+        "indonesian": "masa kedaluwarsa untuk dikonsumsi"
+      },
+      {
+        "japanese": "使用期限",
+        "reading": "しようきげん",
+        "indonesian": "masa kedaluwarsa untuk dipakai"
+      },
+      {
+        "japanese": "切れる（賞味期限が切れる）",
+        "reading": "きれる（しょうみきげんがきれる）",
+        "indonesian": "habis; sudah lewat (cth: sudah lewat masa kedaluwarsa untuk dikonsumsi)"
+      },
+      {
+        "japanese": "切れる（電池が切れる）",
+        "reading": "きれる（でんちがきれる）",
+        "indonesian": "habis (cth: baterainya habis)"
+      },
+      {
+        "japanese": "貴重品",
+        "reading": "きちょうひん",
+        "indonesian": "barang berharga"
+      },
+      {
+        "japanese": "電灯",
+        "reading": "でんとう",
+        "indonesian": "lampu listrik"
+      },
+      {
+        "japanese": "携帯ラジオ",
+        "reading": "けいたいらじお",
+        "indonesian": "radio portabel"
+      },
+      {
+        "japanese": "非常持ち出し品",
+        "reading": "ひじょうもちだしひん",
+        "indonesian": "barang yang harus dibawa dalam keadaan darurat"
+      },
+      {
+        "japanese": "生活（する）",
+        "reading": "せいかつ（する）",
+        "indonesian": "hidup"
+      },
+      {
+        "japanese": "下着",
+        "reading": "したぎ",
+        "indonesian": "pakaian dalam"
+      },
+      {
+        "japanese": "生理用品",
+        "reading": "せいりようひん",
+        "indonesian": "produk kebersihan untuk menstruasi"
+      },
+      {
+        "japanese": "ウェットティッシュ",
+        "reading": "うぇっとてぃっしゅ",
+        "indonesian": "tisu basah"
+      },
+      {
+        "japanese": "ライター",
+        "reading": "らいたー",
+        "indonesian": "lighter / korek api gas"
+      },
+      {
+        "japanese": "使い捨てカイロ",
+        "reading": "つかいすてかいろ",
+        "indonesian": "bantalan pemanas / penghangat sekali pakai"
+      },
+      {
+        "japanese": "粉ミルク",
+        "reading": "こなみるく",
+        "indonesian": "susu bubuk"
+      },
+      {
+        "japanese": "おむつ",
+        "reading": "おむつ",
+        "indonesian": "popok"
+      },
+      {
+        "japanese": "卓上コンロ",
+        "reading": "たくじょうこんろ",
+        "indonesian": "kompor portabel"
+      },
+      {
+        "japanese": "ガスボンベ",
+        "reading": "がすぼんべ",
+        "indonesian": "tabung gas"
+      },
+      {
+        "japanese": "なべ",
+        "reading": "なべ",
+        "indonesian": "panci; periuk"
+      },
+      {
+        "japanese": "アウトドア用品",
+        "reading": "あうとどあようひん",
+        "indonesian": "perlengkapan untuk kegiatan luar ruangan (outdoor)"
+      },
+      {
+        "japanese": "かぜ薬",
+        "reading": "かぜぐすり",
+        "indonesian": "obat flu; obat pilek"
+      },
+      {
+        "japanese": "ばんそうこう",
+        "reading": "ばんそうこう",
+        "indonesian": "plester; perban (untuk menutup luka)"
+      },
+      {
+        "japanese": "消毒液",
+        "reading": "しょうどくえき",
+        "indonesian": "larutan antiseptik"
+      },
+      {
+        "japanese": "モバイルバッテリー",
+        "reading": "もばいるばってりー",
+        "indonesian": "charger / pengisi daya portabel"
+      },
+      {
+        "japanese": "現金",
+        "reading": "げんきん",
+        "indonesian": "uang tunai"
+      },
+      {
+        "japanese": "預金通帳",
+        "reading": "よきんつうちょう",
+        "indonesian": "buku tabungan rekening bank"
+      },
+      {
+        "japanese": "パスポート",
+        "reading": "ぱすぽーと",
+        "indonesian": "paspor"
+      },
+      {
+        "japanese": "健康保険証",
+        "reading": "けんこうほけんしょう",
+        "indonesian": "kartu asuransi kesehatan"
+      },
+      {
+        "japanese": "外国人登録証",
+        "reading": "がいこくじんとうろくしょう",
+        "indonesian": "kartu pendaftaran orang asing"
+      },
+      {
+        "japanese": "缶づめ",
+        "reading": "かんづめ",
+        "indonesian": "makanan kaleng"
+      },
+      {
+        "japanese": "インスタント食品",
+        "reading": "いんすたんとしょくひん",
+        "indonesian": "makanan instan"
+      }
+    ],
+    "17": [
+      {
+        "japanese": "和太鼓",
+        "reading": "わだいこ",
+        "indonesian": "taiko; beduk khas Jepang"
+      },
+      {
+        "japanese": "サークル",
+        "reading": "さーくる",
+        "indonesian": "klub"
+      },
+      {
+        "japanese": "入る（サークルに入る）",
+        "reading": "はいる（さーくるにはいる）",
+        "indonesian": "ikut; bergabung (cth: bergabung di klub)"
+      },
+      {
+        "japanese": "誘う",
+        "reading": "さそう",
+        "indonesian": "mengajak"
+      },
+      {
+        "japanese": "おかげで",
+        "reading": "おかげで",
+        "indonesian": "berkat ～; berkat itu"
+      },
+      {
+        "japanese": "増える",
+        "reading": "ふえる",
+        "indonesian": "bertambah"
+      },
+      {
+        "japanese": "ゲストハウス",
+        "reading": "げすとはうす",
+        "indonesian": "guest house (penginapan berupa rumah dengan beberapa kamar untuk disewakan untuk umum)"
+      },
+      {
+        "japanese": "SNS",
+        "reading": "えすえぬえす",
+        "indonesian": "social networking service / media sosial"
+      },
+      {
+        "japanese": "やりとり",
+        "reading": "やりとり",
+        "indonesian": "interaksi; komunikasi"
+      },
+      {
+        "japanese": "～以外（仕事以外）",
+        "reading": "～いがい（しごといがい）",
+        "indonesian": "selain ～; di luar ～ (cth: selain / di luar pekerjaan)"
+      },
+      {
+        "japanese": "うまい",
+        "reading": "うまい",
+        "indonesian": "terampil; pintar"
+      },
+      {
+        "japanese": "ドラマ",
+        "reading": "どらま",
+        "indonesian": "drama; sinetron"
+      },
+      {
+        "japanese": "ほとんど",
+        "reading": "ほとんど",
+        "indonesian": "kebanyakan; umumnya"
+      },
+      {
+        "japanese": "セリフ",
+        "reading": "せりふ",
+        "indonesian": "dialog"
+      },
+      {
+        "japanese": "アイディア",
+        "reading": "あいでぃあ",
+        "indonesian": "ide"
+      },
+      {
+        "japanese": "笑う",
+        "reading": "わらう",
+        "indonesian": "tertawa"
+      },
+      {
+        "japanese": "そろそろ",
+        "reading": "そろそろ",
+        "indonesian": "sudah hampir"
+      },
+      {
+        "japanese": "～のころ（最初のころ）",
+        "reading": "～のころ（さいしょのころ）",
+        "indonesian": "saat; waktu ～ (cth: saat awal-awal)"
+      },
+      {
+        "japanese": "苦労する",
+        "reading": "くろうする",
+        "indonesian": "menjalani saat-saat yang berat; kesulitan"
+      },
+      {
+        "japanese": "締め日",
+        "reading": "しめび",
+        "indonesian": "tenggat; batas waktu penyelesaian transaksi"
+      },
+      {
+        "japanese": "納期",
+        "reading": "のうき",
+        "indonesian": "tenggat; batas waktu pengiriman"
+      },
+      {
+        "japanese": "友だちリクエスト",
+        "reading": "ともだちりくえすと",
+        "indonesian": "permintaan pertemanan"
+      },
+      {
+        "japanese": "承認する",
+        "reading": "しょうにんする",
+        "indonesian": "menyetujui; menerima"
+      },
+      {
+        "japanese": "授業",
+        "reading": "じゅぎょう",
+        "indonesian": "kuliah; pelajaran"
+      },
+      {
+        "japanese": "問題",
+        "reading": "もんだい",
+        "indonesian": "masalah"
+      },
+      {
+        "japanese": "感謝する",
+        "reading": "かんしゃする",
+        "indonesian": "menghargai; berterima kasih"
+      }
     ]
   }
 }
