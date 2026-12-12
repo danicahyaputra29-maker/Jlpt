@@ -2075,6 +2075,1662 @@
         "reading": "かえり",
         "indonesian": "perjalanan pulang"
       }
+    ],
+    "6": [
+      {
+        "japanese": "～発",
+        "reading": "～はつ",
+        "indonesian": "berangkat pada ~"
+      },
+      {
+        "japanese": "～着",
+        "reading": "～ちゃく",
+        "indonesian": "tiba di ~"
+      },
+      {
+        "japanese": "～号",
+        "reading": "～ごう",
+        "indonesian": "nomor ~"
+      },
+      {
+        "japanese": "～号車",
+        "reading": "～ごうしゃ",
+        "indonesian": "gerbong nomor ~"
+      },
+      {
+        "japanese": "～席",
+        "reading": "～せき",
+        "indonesian": "tempat duduk nomor ~"
+      },
+      {
+        "japanese": "特急券",
+        "reading": "とっきゅうけん",
+        "indonesian": "tiket kereta jenis ekspres (limited express)"
+      },
+      {
+        "japanese": "秋田",
+        "reading": "あきた",
+        "indonesian": "Akita"
+      },
+      {
+        "japanese": "こまち",
+        "reading": "こまち",
+        "indonesian": "Komachi (salah satu jenis kereta Shinkansen)"
+      },
+      {
+        "japanese": "通路側",
+        "reading": "つうろがわ",
+        "indonesian": "tempat duduk dekat lorong"
+      },
+      {
+        "japanese": "窓側",
+        "reading": "まどがわ",
+        "indonesian": "tempat duduk dekat jendela"
+      },
+      {
+        "japanese": "遅れ",
+        "reading": "おくれ",
+        "indonesian": "terlambat"
+      },
+      {
+        "japanese": "約（約10分）",
+        "reading": "やく（やくじゅっぷん）",
+        "indonesian": "sekitar ~ / kira-kira ~ (cth: kira-kira 10 menit)"
+      },
+      {
+        "japanese": "～両編成（10両編成）",
+        "reading": "～りょうへんせい（じゅうりょうへんせい）",
+        "indonesian": "terdiri dari ~ gerbong (cth: terdiri dari 10 gerbong kereta)"
+      },
+      {
+        "japanese": "運転見合わせ",
+        "reading": "うんてんみあわせ",
+        "indonesian": "dihentikan sementara waktu; ditunda"
+      },
+      {
+        "japanese": "お知らせ",
+        "reading": "おしらせ",
+        "indonesian": "pengumuman"
+      },
+      {
+        "japanese": "台風～号",
+        "reading": "たいふう～ごう",
+        "indonesian": "angin topan nomor ～"
+      },
+      {
+        "japanese": "接近",
+        "reading": "せっきん",
+        "indonesian": "mendekat"
+      },
+      {
+        "japanese": "～に伴い",
+        "reading": "～にともない",
+        "indonesian": "sebagai akibat dari ～"
+      },
+      {
+        "japanese": "見合わせる",
+        "reading": "みあわせる",
+        "indonesian": "menunda"
+      },
+      {
+        "japanese": "ゆば",
+        "reading": "ゆば",
+        "indonesian": "yuba (kulit tahu khas Jepang)"
+      },
+      {
+        "japanese": "外国",
+        "reading": "がいこく",
+        "indonesian": "luar negeri"
+      },
+      {
+        "japanese": "～泊（1泊）",
+        "reading": "～はく（いっぱく）",
+        "indonesian": "menginap ～ malam (cth: menginap semalam / 1 malam)"
+      },
+      {
+        "japanese": "名物",
+        "reading": "めいぶつ",
+        "indonesian": "kuliner khas lokal"
+      },
+      {
+        "japanese": "東照宮",
+        "reading": "とうしょうぐう",
+        "indonesian": "Kuil Toshogu"
+      },
+      {
+        "japanese": "中禅寺湖",
+        "reading": "ちゅうぜんじこ",
+        "indonesian": "Danau Chuzenji"
+      },
+      {
+        "japanese": "指定席",
+        "reading": "していせき",
+        "indonesian": "tempat duduk sesuai pesanan"
+      },
+      {
+        "japanese": "自由席",
+        "reading": "じゆうせき",
+        "indonesian": "tempat duduk bebas"
+      },
+      {
+        "japanese": "～番乗り場",
+        "reading": "～ばんのりば",
+        "indonesian": "peron nomor ~"
+      },
+      {
+        "japanese": "～番線",
+        "reading": "～ばんせん",
+        "indonesian": "jalur nomor ~"
+      },
+      {
+        "japanese": "～行き",
+        "reading": "～いき／ゆき",
+        "indonesian": "tujuan (ke) ～"
+      },
+      {
+        "japanese": "～線",
+        "reading": "～せん",
+        "indonesian": "jalur ～"
+      },
+      {
+        "japanese": "～方面",
+        "reading": "～ほうめん",
+        "indonesian": "arah ～"
+      },
+      {
+        "japanese": "発車する",
+        "reading": "はっしゃする",
+        "indonesian": "berangkat"
+      },
+      {
+        "japanese": "到着する",
+        "reading": "とうちゃくする",
+        "indonesian": "tiba"
+      },
+      {
+        "japanese": "乗り換える",
+        "reading": "のりかえる",
+        "indonesian": "berpindah; transfer"
+      },
+      {
+        "japanese": "特急",
+        "reading": "とっきゅう",
+        "indonesian": "kereta ekspres (limited express)"
+      },
+      {
+        "japanese": "～両（9両）",
+        "reading": "～りょう（きゅうりょう）",
+        "indonesian": "～ gerbong (cth: sembilan gerbong)"
+      },
+      {
+        "japanese": "順",
+        "reading": "じゅん",
+        "indonesian": "urutan"
+      },
+      {
+        "japanese": "グリーン車",
+        "reading": "ぐりーんしゃ",
+        "indonesian": "green car (gerbong eksekutif; gerbong kelas utama)"
+      },
+      {
+        "japanese": "金沢",
+        "reading": "かなざわ",
+        "indonesian": "Kanazawa"
+      },
+      {
+        "japanese": "列車",
+        "reading": "れっしゃ",
+        "indonesian": "kereta"
+      },
+      {
+        "japanese": "乗車／ご乗車",
+        "reading": "じょうしゃ／ごじょうしゃ",
+        "indonesian": "naik ke kereta"
+      },
+      {
+        "japanese": "～ほど（3分ほど）",
+        "reading": "～ほど（さんぷんほど）",
+        "indonesian": "sekitar ~ / kira-kira ~ (cth: kira-kira 3 menit)"
+      },
+      {
+        "japanese": "岡山",
+        "reading": "おかやま",
+        "indonesian": "Okayama"
+      },
+      {
+        "japanese": "お出口",
+        "reading": "おでぐち",
+        "indonesian": "pintu keluar (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "左側",
+        "reading": "ひだりがわ",
+        "indonesian": "sisi kiri"
+      },
+      {
+        "japanese": "各駅",
+        "reading": "かくえき",
+        "indonesian": "setiap stasiun"
+      },
+      {
+        "japanese": "向かい側",
+        "reading": "むかいがわ",
+        "indonesian": "sisi berlawanan"
+      },
+      {
+        "japanese": "中ほど",
+        "reading": "なかほど",
+        "indonesian": "tengah"
+      },
+      {
+        "japanese": "ご案内をいたします",
+        "reading": "ごあんないをいたします",
+        "indonesian": "Berikut adalah pengumuman. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お越しください",
+        "reading": "おこしください",
+        "indonesian": "Silakan menuju ke ～ (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "事故",
+        "reading": "じこ",
+        "indonesian": "kecelakaan"
+      },
+      {
+        "japanese": "壊れる",
+        "reading": "こわれる",
+        "indonesian": "rusak"
+      },
+      {
+        "japanese": "信号",
+        "reading": "しんごう",
+        "indonesian": "lampu lalu lintas"
+      },
+      {
+        "japanese": "信号故障",
+        "reading": "しんごうこしょう",
+        "indonesian": "kerusakan lampu lalu lintas"
+      },
+      {
+        "japanese": "アナウンス",
+        "reading": "あなうんす",
+        "indonesian": "pengumuman"
+      },
+      {
+        "japanese": "困る",
+        "reading": "こまる",
+        "indonesian": "menyulitkan; membuat susah / jengkel"
+      },
+      {
+        "japanese": "何て言ってましたか？",
+        "reading": "なんていってましたか？",
+        "indonesian": "Apa katanya?"
+      },
+      {
+        "japanese": "当駅",
+        "reading": "とうえき",
+        "indonesian": "stasiun ini"
+      },
+      {
+        "japanese": "～のため",
+        "reading": "～のため",
+        "indonesian": "karena ～"
+      },
+      {
+        "japanese": "運転",
+        "reading": "うんてん",
+        "indonesian": "pengoperasian (kereta)"
+      },
+      {
+        "japanese": "お急ぎのところ",
+        "reading": "おいそぎのところ",
+        "indonesian": "dalam keadaan terburu-buru (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お知らせいたします",
+        "reading": "おしらせいたします",
+        "indonesian": "Berikut adalah pengumuman. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "行っております",
+        "reading": "おこなっております",
+        "indonesian": "melakukan ～ (ungkapan bentuk sopan untuk しています)"
+      },
+      {
+        "japanese": "ご迷惑をおかけします",
+        "reading": "ごめいわくをおかけします",
+        "indonesian": "Mohon maaf atas ketidaknyamanannya. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "人身事故",
+        "reading": "じんしんじこ",
+        "indonesian": "kecelakaan fatal / serius"
+      },
+      {
+        "japanese": "影響",
+        "reading": "えいきょう",
+        "indonesian": "dampak"
+      },
+      {
+        "japanese": "全線",
+        "reading": "ぜんせん",
+        "indonesian": "seluruh jalur"
+      },
+      {
+        "japanese": "お越し",
+        "reading": "おこし",
+        "indonesian": "menuju (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "ご利用ください",
+        "reading": "ごりようください",
+        "indonesian": "Silakan gunakan (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "感動する",
+        "reading": "かんどうする",
+        "indonesian": "menjadi tersentuh"
+      },
+      {
+        "japanese": "気持ちいい",
+        "reading": "きもちいい",
+        "indonesian": "menyegarkan perasaan / suasana hati"
+      },
+      {
+        "japanese": "残念（な）",
+        "reading": "ざんねん（な）",
+        "indonesian": "mengecewakan"
+      },
+      {
+        "japanese": "疲れる",
+        "reading": "つかれる",
+        "indonesian": "lelah; capek / capai"
+      },
+      {
+        "japanese": "びっくりする",
+        "reading": "びっくりする",
+        "indonesian": "kaget; terkejut"
+      },
+      {
+        "japanese": "驚く",
+        "reading": "おどろく",
+        "indonesian": "kaget; terkejut"
+      },
+      {
+        "japanese": "こわい",
+        "reading": "こわい",
+        "indonesian": "takut"
+      },
+      {
+        "japanese": "よかった",
+        "reading": "よかった",
+        "indonesian": "bagus"
+      },
+      {
+        "japanese": "大阪",
+        "reading": "おおさか",
+        "indonesian": "Osaka"
+      },
+      {
+        "japanese": "串カツ",
+        "reading": "くしかつ",
+        "indonesian": "kushi-katsu (masakan campuran daging, sayuran dan seafood yang ditusukkan seperti sate)"
+      },
+      {
+        "japanese": "たこ焼き",
+        "reading": "たこやき",
+        "indonesian": "takoyaki (masakan dengan isian gurita yang dipanggang berbentuk bola-bola)"
+      },
+      {
+        "japanese": "登る",
+        "reading": "のぼる",
+        "indonesian": "naik"
+      },
+      {
+        "japanese": "あべのハルカス",
+        "reading": "あべのはるかす",
+        "indonesian": "Abeno Harukas (nama gedung pencakar langit di Osaka)"
+      },
+      {
+        "japanese": "大阪城",
+        "reading": "おおさかじょう",
+        "indonesian": "Kastel Osaka"
+      },
+      {
+        "japanese": "通天閣",
+        "reading": "つうてんかく",
+        "indonesian": "Menara Tsutenkaku"
+      },
+      {
+        "japanese": "鳥",
+        "reading": "とり",
+        "indonesian": "burung"
+      },
+      {
+        "japanese": "あげる",
+        "reading": "あげる",
+        "indonesian": "memberi"
+      },
+      {
+        "japanese": "つり",
+        "reading": "つり",
+        "indonesian": "memancing"
+      },
+      {
+        "japanese": "空",
+        "reading": "そら",
+        "indonesian": "langit"
+      },
+      {
+        "japanese": "ウミネコ",
+        "reading": "うみねこ",
+        "indonesian": "camar ekor hitam"
+      },
+      {
+        "japanese": "あの辺",
+        "reading": "あのへん",
+        "indonesian": "sekitar sana"
+      },
+      {
+        "japanese": "浄土ヶ浜",
+        "reading": "じょうどがはま",
+        "indonesian": "Pantai Jodogahama"
+      },
+      {
+        "japanese": "ケーブルカー",
+        "reading": "けーぶるかー",
+        "indonesian": "kereta gantung"
+      },
+      {
+        "japanese": "歩く",
+        "reading": "あるく",
+        "indonesian": "berjalan"
+      },
+      {
+        "japanese": "リス",
+        "reading": "りす",
+        "indonesian": "tupai"
+      },
+      {
+        "japanese": "だから",
+        "reading": "だから",
+        "indonesian": "karena itulah"
+      },
+      {
+        "japanese": "あきらめる",
+        "reading": "あきらめる",
+        "indonesian": "menyerah"
+      },
+      {
+        "japanese": "頂上",
+        "reading": "ちょうじょう",
+        "indonesian": "puncak"
+      },
+      {
+        "japanese": "高尾山",
+        "reading": "たかおさん",
+        "indonesian": "Gunung Takao"
+      },
+      {
+        "japanese": "町並み",
+        "reading": "まちなみ",
+        "indonesian": "pemandangan kota"
+      },
+      {
+        "japanese": "花畑",
+        "reading": "はなばたけ",
+        "indonesian": "ladang bunga"
+      },
+      {
+        "japanese": "イルミネーション",
+        "reading": "いるみねーしょん",
+        "indonesian": "iluminasi (penerangan dengan lampu hias)"
+      },
+      {
+        "japanese": "ショー",
+        "reading": "しょー",
+        "indonesian": "pertunjukan"
+      },
+      {
+        "japanese": "泊まる",
+        "reading": "とまる",
+        "indonesian": "menginap"
+      },
+      {
+        "japanese": "滝",
+        "reading": "たき",
+        "indonesian": "air terjun"
+      },
+      {
+        "japanese": "きらきら",
+        "reading": "きらきら",
+        "indonesian": "kilauan"
+      },
+      {
+        "japanese": "光る",
+        "reading": "ひかる",
+        "indonesian": "bercahaya"
+      },
+      {
+        "japanese": "ハウステンボス",
+        "reading": "はうすてんぼす",
+        "indonesian": "Huis Ten Bosch (taman rekreasi di Prefektur Nagasaki)"
+      },
+      {
+        "japanese": "オランダ",
+        "reading": "おらんだ",
+        "indonesian": "Belanda"
+      },
+      {
+        "japanese": "インスタントラーメン",
+        "reading": "いんすたんとらーめん",
+        "indonesian": "mi instan"
+      },
+      {
+        "japanese": "描く",
+        "reading": "かく",
+        "indonesian": "menggambar; melukis"
+      },
+      {
+        "japanese": "カップラーメン",
+        "reading": "かっぷらーめん",
+        "indonesian": "mi instan dalam kemasan cup"
+      },
+      {
+        "japanese": "絵",
+        "reading": "え",
+        "indonesian": "gambar"
+      },
+      {
+        "japanese": "トッピング",
+        "reading": "とっぴんぐ",
+        "indonesian": "topping; taburan"
+      }
+    ],
+    "7": [
+      {
+        "japanese": "おみこし",
+        "reading": "おみこし",
+        "indonesian": "kuil portabel (semacam kuil yang bisa dibawa dan dipindahkan)"
+      },
+      {
+        "japanese": "かつぐ",
+        "reading": "かつぐ",
+        "indonesian": "mengusung (di bahu / pundak)"
+      },
+      {
+        "japanese": "海岸",
+        "reading": "かいがん",
+        "indonesian": "pantai"
+      },
+      {
+        "japanese": "ごみ",
+        "reading": "ごみ",
+        "indonesian": "sampah"
+      },
+      {
+        "japanese": "拾う",
+        "reading": "ひろう",
+        "indonesian": "memungut"
+      },
+      {
+        "japanese": "出る（水が出る）",
+        "reading": "でる（みずがでる）",
+        "indonesian": "mengalir (cth: air mengalir)"
+      },
+      {
+        "japanese": "地震",
+        "reading": "じしん",
+        "indonesian": "gempa bumi"
+      },
+      {
+        "japanese": "火事",
+        "reading": "かじ",
+        "indonesian": "kebakaran"
+      },
+      {
+        "japanese": "訓練",
+        "reading": "くんれん",
+        "indonesian": "latihan"
+      },
+      {
+        "japanese": "断水（する）",
+        "reading": "だんすい（する）",
+        "indonesian": "pemadaman air"
+      },
+      {
+        "japanese": "水道工事",
+        "reading": "すいどうこうじ",
+        "indonesian": "pekerjaan perbaikan saluran air"
+      },
+      {
+        "japanese": "濁る（水が濁る）",
+        "reading": "にごる（みずがにごる）",
+        "indonesian": "keruh (cth: airnya keruh)"
+      },
+      {
+        "japanese": "使用する",
+        "reading": "しようする",
+        "indonesian": "menggunakan"
+      },
+      {
+        "japanese": "お知らせ",
+        "reading": "おしらせ",
+        "indonesian": "pengumuman"
+      },
+      {
+        "japanese": "下記のとおり",
+        "reading": "かきのとおり",
+        "indonesian": "sebagai berikut"
+      },
+      {
+        "japanese": "しばらく",
+        "reading": "しばらく",
+        "indonesian": "sebentar"
+      },
+      {
+        "japanese": "出す（水を出す）",
+        "reading": "だす（みずをだす）",
+        "indonesian": "mengalirkan (cth: mengalirkan air)"
+      },
+      {
+        "japanese": "迷惑／ご迷惑",
+        "reading": "めいわく／ごめいわく",
+        "indonesian": "ketidaknyamanan"
+      },
+      {
+        "japanese": "ご協力お願いいたします",
+        "reading": "ごきょうりょくおねがいいたします",
+        "indonesian": "Kami mohon kerja sama Anda. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "防災",
+        "reading": "ぼうさい",
+        "indonesian": "pencegahan bencana"
+      },
+      {
+        "japanese": "小学校",
+        "reading": "しょうがっこう",
+        "indonesian": "Sekolah Dasar (SD)"
+      },
+      {
+        "japanese": "校庭",
+        "reading": "こうてい",
+        "indonesian": "halaman sekolah"
+      },
+      {
+        "japanese": "雨天",
+        "reading": "うてん",
+        "indonesian": "hujan"
+      },
+      {
+        "japanese": "場合",
+        "reading": "ばあい",
+        "indonesian": "apabila"
+      },
+      {
+        "japanese": "内容",
+        "reading": "ないよう",
+        "indonesian": "isi"
+      },
+      {
+        "japanese": "通報訓練",
+        "reading": "つうほうくんれん",
+        "indonesian": "pelatihan pelaporan bencana"
+      },
+      {
+        "japanese": "避難訓練",
+        "reading": "ひなんくんれん",
+        "indonesian": "pelatihan evakuasi"
+      },
+      {
+        "japanese": "消火訓練",
+        "reading": "しょうかくんれん",
+        "indonesian": "pelatihan pemadaman kebakaran"
+      },
+      {
+        "japanese": "AED訓練",
+        "reading": "えーいーでぃーくんれん",
+        "indonesian": "pelatihan penyelamatan dasar menggunakan AED (Automated External Defibrillator)"
+      },
+      {
+        "japanese": "隣近所の人",
+        "reading": "となりきんじょのひと",
+        "indonesian": "tetangga"
+      },
+      {
+        "japanese": "声をかけあう",
+        "reading": "こえをかけあう",
+        "indonesian": "saling berbicara / menyampaikan satu sama lain"
+      },
+      {
+        "japanese": "条件",
+        "reading": "じょうけん",
+        "indonesian": "kondisi; syarat"
+      },
+      {
+        "japanese": "運動靴",
+        "reading": "うんどうぐつ",
+        "indonesian": "sepatu olahraga"
+      },
+      {
+        "japanese": "動きやすい",
+        "reading": "うごきやすい",
+        "indonesian": "mudah bergerak"
+      },
+      {
+        "japanese": "はっぴ",
+        "reading": "はっぴ",
+        "indonesian": "rompi happi"
+      },
+      {
+        "japanese": "貸し出し",
+        "reading": "かしだし",
+        "indonesian": "rental"
+      },
+      {
+        "japanese": "希望",
+        "reading": "きぼう",
+        "indonesian": "harapan; keinginan"
+      },
+      {
+        "japanese": "申し込む",
+        "reading": "もうしこむ",
+        "indonesian": "mendaftarkan diri"
+      },
+      {
+        "japanese": "集合",
+        "reading": "しゅうごう",
+        "indonesian": "berkumpul"
+      },
+      {
+        "japanese": "ジーンズ",
+        "reading": "じーんず",
+        "indonesian": "celana jin (jeans)"
+      },
+      {
+        "japanese": "当日",
+        "reading": "とうじつ",
+        "indonesian": "pada hari itu (Hari-H)"
+      },
+      {
+        "japanese": "おいでください",
+        "reading": "おいでください",
+        "indonesian": "Silakan datang. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "延期する",
+        "reading": "えんきする",
+        "indonesian": "ditunda; diundur"
+      },
+      {
+        "japanese": "持ち物",
+        "reading": "もちもの",
+        "indonesian": "bawaan (barang yang perlu dibawa)"
+      },
+      {
+        "japanese": "汚れる",
+        "reading": "よごれる",
+        "indonesian": "menjadi kotor"
+      },
+      {
+        "japanese": "軍手",
+        "reading": "ぐんて",
+        "indonesian": "sarung tangan kerja"
+      },
+      {
+        "japanese": "～程度（2時間程度）",
+        "reading": "～ていど（にじかんていど）",
+        "indonesian": "sekitar ～ (cth: sekitar 2 jam)"
+      },
+      {
+        "japanese": "作業",
+        "reading": "さぎょう",
+        "indonesian": "pekerjaan"
+      },
+      {
+        "japanese": "世話役",
+        "reading": "せわやく",
+        "indonesian": "fasilitator"
+      },
+      {
+        "japanese": "会（ボランティアの会）",
+        "reading": "かい（ぼらんてぃあのかい）",
+        "indonesian": "kelompok; grup (cth: grup sukarelawan)"
+      },
+      {
+        "japanese": "ガス",
+        "reading": "がす",
+        "indonesian": "gas"
+      },
+      {
+        "japanese": "点検",
+        "reading": "てんけん",
+        "indonesian": "inspeksi; pengecekan"
+      },
+      {
+        "japanese": "フリーマーケット",
+        "reading": "ふりーまーけっと",
+        "indonesian": "flea market (semacam pasar kaget; pasar loak)"
+      },
+      {
+        "japanese": "祭り／お祭り",
+        "reading": "まつり／おまつり",
+        "indonesian": "festival"
+      },
+      {
+        "japanese": "寄付",
+        "reading": "きふ",
+        "indonesian": "donasi"
+      },
+      {
+        "japanese": "お願い",
+        "reading": "おねがい",
+        "indonesian": "permintaan"
+      },
+      {
+        "japanese": "花火大会",
+        "reading": "はなびたいかい",
+        "indonesian": "pesta kembang api"
+      },
+      {
+        "japanese": "今月",
+        "reading": "こんげつ",
+        "indonesian": "bulan ini"
+      },
+      {
+        "japanese": "来月",
+        "reading": "らいげつ",
+        "indonesian": "bulan depan"
+      },
+      {
+        "japanese": "ポスト",
+        "reading": "ぽすと",
+        "indonesian": "kotak pos"
+      },
+      {
+        "japanese": "ガス会社",
+        "reading": "がすがいしゃ",
+        "indonesian": "perusahaan gas"
+      },
+      {
+        "japanese": "間（14時から15時の間）",
+        "reading": "あいだ（じゅうよじからじゅうごじのあいだ）",
+        "indonesian": "antara (cth: antara pukul 14:00 - 15:00)"
+      },
+      {
+        "japanese": "封筒",
+        "reading": "ふうとう",
+        "indonesian": "amplop"
+      },
+      {
+        "japanese": "手紙",
+        "reading": "てがみ",
+        "indonesian": "surat"
+      },
+      {
+        "japanese": "～だけ",
+        "reading": "～だけ",
+        "indonesian": "hanya ～"
+      },
+      {
+        "japanese": "中止",
+        "reading": "ちゅうし",
+        "indonesian": "batal"
+      },
+      {
+        "japanese": "広場",
+        "reading": "ひろば",
+        "indonesian": "lapangan"
+      },
+      {
+        "japanese": "～回目（2回目）",
+        "reading": "～かいめ（にかいめ）",
+        "indonesian": "(yang) ke～ (cth: yang ke-2 / kedua)"
+      },
+      {
+        "japanese": "食器",
+        "reading": "しょっき",
+        "indonesian": "alat makan"
+      },
+      {
+        "japanese": "おもちゃ",
+        "reading": "おもちゃ",
+        "indonesian": "mainan"
+      },
+      {
+        "japanese": "コンサート",
+        "reading": "こんさーと",
+        "indonesian": "konser"
+      },
+      {
+        "japanese": "販売会",
+        "reading": "はんばいかい",
+        "indonesian": "acara pemasaran / penjualan"
+      },
+      {
+        "japanese": "カラオケ大会",
+        "reading": "からおけたいかい",
+        "indonesian": "kompetisi karaoke"
+      },
+      {
+        "japanese": "ブラスバンド",
+        "reading": "ぶらすばんど",
+        "indonesian": "orkes alat musik tiup (brass band)"
+      },
+      {
+        "japanese": "演奏",
+        "reading": "えんそう",
+        "indonesian": "pertunjukan musik"
+      },
+      {
+        "japanese": "踊り",
+        "reading": "おどり",
+        "indonesian": "tarian"
+      },
+      {
+        "japanese": "練習",
+        "reading": "れんしゅう",
+        "indonesian": "latihan"
+      },
+      {
+        "japanese": "道の駅",
+        "reading": "みちのえき",
+        "indonesian": "Michi-no-eki (stasiun tepi jalan)"
+      },
+      {
+        "japanese": "公民館",
+        "reading": "こうみんかん",
+        "indonesian": "pusat / aula komunitas lokal"
+      },
+      {
+        "japanese": "市民センター",
+        "reading": "しみんせんたー",
+        "indonesian": "balai warga"
+      },
+      {
+        "japanese": "～において",
+        "reading": "～において",
+        "indonesian": "di ～"
+      },
+      {
+        "japanese": "開催する",
+        "reading": "かいさいする",
+        "indonesian": "mengadakan"
+      },
+      {
+        "japanese": "入場券",
+        "reading": "にゅうじょうけん",
+        "indonesian": "tiket masuk"
+      },
+      {
+        "japanese": "販売中",
+        "reading": "はんばいちゅう",
+        "indonesian": "sedang dijual; dalam masa penjualan"
+      },
+      {
+        "japanese": "ピアノの夕べ",
+        "reading": "ぴあののゆうべ",
+        "indonesian": "malam musik piano"
+      },
+      {
+        "japanese": "および",
+        "reading": "および",
+        "indonesian": "dan"
+      },
+      {
+        "japanese": "～からお知らせします",
+        "reading": "～からおしらせします",
+        "indonesian": "(Berikut ini adalah) pengumuman dari ～. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "皆様のご来場をお待ちしています",
+        "reading": "みなさまのごらいじょうをおまちしています",
+        "indonesian": "Kami menantikan kehadiran / kedatangan Anda. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "明日",
+        "reading": "あす",
+        "indonesian": "besok"
+      },
+      {
+        "japanese": "行う",
+        "reading": "おこなう",
+        "indonesian": "menyelenggarakan"
+      },
+      {
+        "japanese": "見学（する）",
+        "reading": "けんがく（する）",
+        "indonesian": "mengamati; mengobservasi; meninjau"
+      },
+      {
+        "japanese": "どなたでも",
+        "reading": "どなたでも",
+        "indonesian": "siapapun (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "～からのお知らせです",
+        "reading": "～からのおしらせです",
+        "indonesian": "(Berikut ini adalah) pengumuman dari ～. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お気軽にお越しください",
+        "reading": "おきがるにおこしください",
+        "indonesian": "Silakan mampir / berkunjung. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "～について",
+        "reading": "～について",
+        "indonesian": "tentang; mengenai"
+      },
+      {
+        "japanese": "本日",
+        "reading": "ほんじつ",
+        "indonesian": "hari ini"
+      },
+      {
+        "japanese": "開く",
+        "reading": "ひらく",
+        "indonesian": "mengadakan"
+      },
+      {
+        "japanese": "予定する",
+        "reading": "よていする",
+        "indonesian": "dijadwalkan"
+      },
+      {
+        "japanese": "～についてお知らせします",
+        "reading": "～についておしらせします",
+        "indonesian": "Kami mengumumkan tentang ～. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お誘い合わせの上、お出かけください",
+        "reading": "おさそいあわせのうえ、おでかけください",
+        "indonesian": "Silakan hadiri acara kami bersama teman dan keluarga Anda. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "地元",
+        "reading": "じもと",
+        "indonesian": "lokal"
+      },
+      {
+        "japanese": "農家",
+        "reading": "のうか",
+        "indonesian": "petani"
+      },
+      {
+        "japanese": "生産する",
+        "reading": "せいさんする",
+        "indonesian": "memproduksi"
+      },
+      {
+        "japanese": "町役場",
+        "reading": "まちやくば",
+        "indonesian": "balai kota"
+      },
+      {
+        "japanese": "盆踊り",
+        "reading": "ぼんおどり",
+        "indonesian": "tarian Bon Odori"
+      },
+      {
+        "japanese": "輪になる",
+        "reading": "わになる",
+        "indonesian": "membuat lingkaran"
+      },
+      {
+        "japanese": "～に合わせて（音楽に合わせて）",
+        "reading": "～にあわせて（おんがくにあわせて）",
+        "indonesian": "mengikuti ～ (cth: mengikuti iringan musik)"
+      },
+      {
+        "japanese": "だれでも",
+        "reading": "だれでも",
+        "indonesian": "siapapun"
+      },
+      {
+        "japanese": "～たち（娘たち）",
+        "reading": "～たち（むすめたち）",
+        "indonesian": "pengungkapan jamak dari orang / manusia (cth: putri-putriku)"
+      },
+      {
+        "japanese": "1人で",
+        "reading": "ひとりで",
+        "indonesian": "(melakukan) sendiri (tanpa bantuan orang lain)"
+      }
+    ],
+    "8": [
+      {
+        "japanese": "イベント会場",
+        "reading": "いべんとかいじょう",
+        "indonesian": "tempat acara / kegiatan"
+      },
+      {
+        "japanese": "屋台",
+        "reading": "やたい",
+        "indonesian": "warung; pedagang kaki lima (PKL)"
+      },
+      {
+        "japanese": "ステージ",
+        "reading": "すてーじ",
+        "indonesian": "panggung"
+      },
+      {
+        "japanese": "パフォーマンス",
+        "reading": "ぱふぉーまんす",
+        "indonesian": "penampilan"
+      },
+      {
+        "japanese": "観光紹介",
+        "reading": "かんこうしょうかい",
+        "indonesian": "gerai / konter informasi wisata"
+      },
+      {
+        "japanese": "～コーナー",
+        "reading": "～こーなー",
+        "indonesian": "gerai / konter ～"
+      },
+      {
+        "japanese": "スピーチコンテスト",
+        "reading": "すぴーちこんてすと",
+        "indonesian": "kontes / lomba pidato"
+      },
+      {
+        "japanese": "～コンテスト",
+        "reading": "～こんてすと",
+        "indonesian": "kontes / lomba ～"
+      },
+      {
+        "japanese": "カラオケ",
+        "reading": "からおけ",
+        "indonesian": "karaoke"
+      },
+      {
+        "japanese": "～大会",
+        "reading": "～たいかい",
+        "indonesian": "kompetisi ～"
+      },
+      {
+        "japanese": "合気道",
+        "reading": "あいきどう",
+        "indonesian": "aikido"
+      },
+      {
+        "japanese": "～デモンストレーション",
+        "reading": "～でもんすとれーしょん",
+        "indonesian": "peragaan ～"
+      },
+      {
+        "japanese": "世界",
+        "reading": "せかい",
+        "indonesian": "dunia"
+      },
+      {
+        "japanese": "遊び",
+        "reading": "あそび",
+        "indonesian": "permainan"
+      },
+      {
+        "japanese": "～体験",
+        "reading": "～たいけん",
+        "indonesian": "mencoba ~ (sesuatu)"
+      },
+      {
+        "japanese": "ファッションショー",
+        "reading": "ふぁっしょんしょー",
+        "indonesian": "fashion show (peragaan busana)"
+      },
+      {
+        "japanese": "～ショー",
+        "reading": "～しょー",
+        "indonesian": "pertunjukan; peragaan ～"
+      },
+      {
+        "japanese": "スタンプラリー",
+        "reading": "すたんぷらりー",
+        "indonesian": "mengoleksi stempel"
+      },
+      {
+        "japanese": "国際交流",
+        "reading": "こくさいこうりゅう",
+        "indonesian": "pertukaran budaya internasional"
+      },
+      {
+        "japanese": "入場料",
+        "reading": "にゅうじょうりょう",
+        "indonesian": "harga tiket masuk (HTM)"
+      },
+      {
+        "japanese": "交流プラザ",
+        "reading": "こうりゅうぷらざ",
+        "indonesian": "exchange plaza (ruang pertemuan / ruang pertukaran)"
+      },
+      {
+        "japanese": "主催",
+        "reading": "しゅさい",
+        "indonesian": "pelaksana"
+      },
+      {
+        "japanese": "協力",
+        "reading": "きょうりょく",
+        "indonesian": "kerja sama"
+      },
+      {
+        "japanese": "民族衣装",
+        "reading": "みんぞくいしょう",
+        "indonesian": "pakaian tradisional"
+      },
+      {
+        "japanese": "本部",
+        "reading": "ほんぶ",
+        "indonesian": "kantor pusat"
+      },
+      {
+        "japanese": "ふれあい",
+        "reading": "ふれあい",
+        "indonesian": "berinteraksi; bersentuhan langsung"
+      },
+      {
+        "japanese": "フラダンス",
+        "reading": "ふらだんす",
+        "indonesian": "tarian Hula / Hula-Hula (tarian khas Hawaii)"
+      },
+      {
+        "japanese": "和太鼓",
+        "reading": "わだいこ",
+        "indonesian": "Wadaiko (beduk khas Jepang)"
+      },
+      {
+        "japanese": "ワールドマーケット",
+        "reading": "わーるどまーけっと",
+        "indonesian": "world market; pasar aneka barang dunia"
+      },
+      {
+        "japanese": "トルコ",
+        "reading": "とるこ",
+        "indonesian": "Turki"
+      },
+      {
+        "japanese": "ペルー",
+        "reading": "ぺるー",
+        "indonesian": "Peru"
+      },
+      {
+        "japanese": "雑貨",
+        "reading": "ざっか",
+        "indonesian": "aneka barang; pernak-pernik"
+      },
+      {
+        "japanese": "団体紹介",
+        "reading": "だんたいしょうかい",
+        "indonesian": "pengenalan organisasi"
+      },
+      {
+        "japanese": "民芸品",
+        "reading": "みんげいひん",
+        "indonesian": "kerajinan tradisional masyarakat"
+      },
+      {
+        "japanese": "手芸品",
+        "reading": "しゅげいひん",
+        "indonesian": "kerajinan tangan"
+      },
+      {
+        "japanese": "ガーナ",
+        "reading": "がーな",
+        "indonesian": "Ghana"
+      },
+      {
+        "japanese": "フェアトレード",
+        "reading": "ふぇあとれーど",
+        "indonesian": "fair trade (perdagangan adil)"
+      },
+      {
+        "japanese": "外国人支援ネットワーク",
+        "reading": "がいこくじんしえんねっとわーく",
+        "indonesian": "jaringan dukungan bagi orang asing"
+      },
+      {
+        "japanese": "ピニャータ",
+        "reading": "ぴにゃーた",
+        "indonesian": "pinata (benda yang menjadi simbol tradisi saat anak-anak di Meksiko berulang tahun)"
+      },
+      {
+        "japanese": "くす玉割り",
+        "reading": "くすだまわり",
+        "indonesian": "memecahkan bola berisi konfeti"
+      },
+      {
+        "japanese": "中国ゴマ",
+        "reading": "ちゅうごくごま",
+        "indonesian": "diabolo (semacam mainan yoyo khas Tiongkok)"
+      },
+      {
+        "japanese": "回す",
+        "reading": "まわす",
+        "indonesian": "memutar"
+      },
+      {
+        "japanese": "手作り",
+        "reading": "てづくり",
+        "indonesian": "buatan tangan"
+      },
+      {
+        "japanese": "やっている",
+        "reading": "やっている",
+        "indonesian": "berlangsung; dilaksanakan"
+      },
+      {
+        "japanese": "まだ",
+        "reading": "まだ",
+        "indonesian": "masih"
+      },
+      {
+        "japanese": "受け付け",
+        "reading": "うけつけ",
+        "indonesian": "penerimaan tamu"
+      },
+      {
+        "japanese": "あっち",
+        "reading": "あっち",
+        "indonesian": "di sana"
+      },
+      {
+        "japanese": "つきあたり",
+        "reading": "つきあたり",
+        "indonesian": "di ujung ~ (jalan; lorong)"
+      },
+      {
+        "japanese": "たぶん",
+        "reading": "たぶん",
+        "indonesian": "mungkin"
+      },
+      {
+        "japanese": "無理ですか？",
+        "reading": "むりですか？",
+        "indonesian": "Apakah tidak memungkinkan (lagi)?"
+      },
+      {
+        "japanese": "さあ",
+        "reading": "さあ",
+        "indonesian": "Hmmm.. (ekspresi saat Anda menyatakan tidak begitu yakin tentang sesuatu)"
+      },
+      {
+        "japanese": "中学生",
+        "reading": "ちゅうがくせい",
+        "indonesian": "siswa SMP (Sekolah Menengah Pertama)"
+      },
+      {
+        "japanese": "プロ",
+        "reading": "ぷろ",
+        "indonesian": "profesional"
+      },
+      {
+        "japanese": "遠慮する",
+        "reading": "えんりょする",
+        "indonesian": "diharapkan tidak melakukan (sesuatu)"
+      },
+      {
+        "japanese": "出る（カラオケ大会に出る）",
+        "reading": "でる（からおけたいかいにでる）",
+        "indonesian": "berpartisipasi (cth: berpartisipasi pada kompetisi karaoke)"
+      },
+      {
+        "japanese": "参加費",
+        "reading": "さんかひ",
+        "indonesian": "biaya pendaftaran"
+      },
+      {
+        "japanese": "優勝する",
+        "reading": "ゆうしょうする",
+        "indonesian": "memenangkan (kompetisi); pemenang pertama"
+      },
+      {
+        "japanese": "賞品",
+        "reading": "しょうひん",
+        "indonesian": "hadiah"
+      },
+      {
+        "japanese": "出る（賞品が出る）",
+        "reading": "でる（しょうひんがでる）",
+        "indonesian": "(ada) hadiahnya"
+      },
+      {
+        "japanese": "楽器",
+        "reading": "がっき",
+        "indonesian": "alat musik"
+      },
+      {
+        "japanese": "曲",
+        "reading": "きょく",
+        "indonesian": "lagu"
+      },
+      {
+        "japanese": "相談する",
+        "reading": "そうだんする",
+        "indonesian": "berkonsultasi"
+      },
+      {
+        "japanese": "申込書",
+        "reading": "もうしこみしょ",
+        "indonesian": "formulir pendaftaran"
+      },
+      {
+        "japanese": "必要事項",
+        "reading": "ひつようじこう",
+        "indonesian": "informasi yang dibutuhkan"
+      },
+      {
+        "japanese": "申し込み",
+        "reading": "もうしこみ",
+        "indonesian": "pendaftaran; registrasi"
+      },
+      {
+        "japanese": "先着順",
+        "reading": "せんちゃくじゅん",
+        "indonesian": "berdasarkan urutan tiba (siapa cepat dia dapat)"
+      },
+      {
+        "japanese": "順番に",
+        "reading": "じゅんばんに",
+        "indonesian": "secara berurutan"
+      },
+      {
+        "japanese": "いただく",
+        "reading": "いただく",
+        "indonesian": "menerima (ungkapan bentuk sopan dari もらう)"
+      },
+      {
+        "japanese": "スピーチ",
+        "reading": "すぴーち",
+        "indonesian": "pidato"
+      },
+      {
+        "japanese": "テーマ",
+        "reading": "てーま",
+        "indonesian": "topik; tema"
+      },
+      {
+        "japanese": "動画",
+        "reading": "どうが",
+        "indonesian": "video"
+      },
+      {
+        "japanese": "撮影",
+        "reading": "さつえい",
+        "indonesian": "fotografi / pembuatan video"
+      },
+      {
+        "japanese": "飲食",
+        "reading": "いんしょく",
+        "indonesian": "makan dan minum"
+      },
+      {
+        "japanese": "販売",
+        "reading": "はんばい",
+        "indonesian": "penjualan"
+      },
+      {
+        "japanese": "携帯電話",
+        "reading": "けいたいでんわ",
+        "indonesian": "telepon genggam; handphone"
+      },
+      {
+        "japanese": "～内（公園内）",
+        "reading": "～ない（こうえんない）",
+        "indonesian": "dalam ～ (cth: dalam taman)"
+      },
+      {
+        "japanese": "協力（する）",
+        "reading": "きょうりょく（する）",
+        "indonesian": "bekerja sama"
+      },
+      {
+        "japanese": "お子様",
+        "reading": "おこさま",
+        "indonesian": "anak-anak (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "皆様にお願いいたします",
+        "reading": "みなさまにおねがいいたします",
+        "indonesian": "Kami mohon kepada Anda sekalian. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お見えです",
+        "reading": "おみえです",
+        "indonesian": "ada; datang (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "ご遠慮ください（ませ）",
+        "reading": "ごえんりょください（ませ）",
+        "indonesian": "Harap menahan diri (untuk tidak melakukan) ～. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "ご協力よろしくお願いいたします",
+        "reading": "ごきょうりょくよろしくおねがいいたします",
+        "indonesian": "Kami mohon kerja sama Anda. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "電源",
+        "reading": "でんげん",
+        "indonesian": "power; sumber daya (listrik)"
+      },
+      {
+        "japanese": "切る（電源を切る）",
+        "reading": "きる（でんげんをきる）",
+        "indonesian": "mematikan"
+      },
+      {
+        "japanese": "マナーモード",
+        "reading": "まなーもーど",
+        "indonesian": "mode senyap (silent mode)"
+      },
+      {
+        "japanese": "設定する",
+        "reading": "せっていする",
+        "indonesian": "mengeset; mengatur"
+      },
+      {
+        "japanese": "通話（する）",
+        "reading": "つうわ（する）",
+        "indonesian": "berbicara di telepon"
+      },
+      {
+        "japanese": "お忙しい中",
+        "reading": "おいそがしいなか",
+        "indonesian": "Meskipun sibuk / sedang dalam kesibukan (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "おいでくださって、ありがとうございます",
+        "reading": "おいでくださって、ありがとうございます",
+        "indonesian": "Terima kasih atas kedatangan Anda. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "かまいません",
+        "reading": "かまいません",
+        "indonesian": "tidak apa-apa; tidak masalah"
+      },
+      {
+        "japanese": "持ち込み",
+        "reading": "もちこみ",
+        "indonesian": "membawa"
+      },
+      {
+        "japanese": "禁止",
+        "reading": "きんし",
+        "indonesian": "dilarang"
+      },
+      {
+        "japanese": "ロビー",
+        "reading": "ろびー",
+        "indonesian": "lobi"
+      },
+      {
+        "japanese": "ロールケーキ",
+        "reading": "ろーるけーき",
+        "indonesian": "kue bolu gulung"
+      },
+      {
+        "japanese": "終了する",
+        "reading": "しゅうりょうする",
+        "indonesian": "berakhir; selesai"
+      },
+      {
+        "japanese": "個数",
+        "reading": "こすう",
+        "indonesian": "jumlah; kuantitas"
+      },
+      {
+        "japanese": "限られている",
+        "reading": "かぎられている",
+        "indonesian": "dibatasi; terbatas"
+      },
+      {
+        "japanese": "列",
+        "reading": "れつ",
+        "indonesian": "antrean"
+      },
+      {
+        "japanese": "お求めの",
+        "reading": "おもとめの",
+        "indonesian": "ingin membeli (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "お並びください",
+        "reading": "おならびください",
+        "indonesian": "Silakan berbaris. (ungkapan bentuk sopan)"
+      },
+      {
+        "japanese": "太鼓",
+        "reading": "たいこ",
+        "indonesian": "drums / beduk khas Jepang"
+      },
+      {
+        "japanese": "たたく",
+        "reading": "たたく",
+        "indonesian": "menabuh; memukul"
+      },
+      {
+        "japanese": "来年",
+        "reading": "らいねん",
+        "indonesian": "tahun depan"
+      },
+      {
+        "japanese": "バンブーダンス",
+        "reading": "ばんぶーだんす",
+        "indonesian": "Tinikling (tarian tradisional Filipina menggunakan bambu)"
+      },
+      {
+        "japanese": "バングラデシュ",
+        "reading": "ばんぐらでしゅ",
+        "indonesian": "Bangladesh"
+      },
+      {
+        "japanese": "サテー",
+        "reading": "さてー",
+        "indonesian": "sate (makanan khas Indonesia)"
+      }
     ]
   }
 }
