@@ -1,0 +1,292 @@
+{
+  "level": "shokyu-2",
+  "chapters": {
+    "1": [
+      {
+        "japanese": "主任",
+        "reading": "しゅにん",
+        "indonesian": "ketua; kepala"
+      },
+      {
+        "japanese": "パート",
+        "reading": "ぱーと",
+        "indonesian": "pekerja paruh waktu"
+      },
+      {
+        "japanese": "いちばん",
+        "reading": "いちばん",
+        "indonesian": "paling"
+      },
+      {
+        "japanese": "長い",
+        "reading": "ながい",
+        "indonesian": "lama; panjang (waktu)"
+      },
+      {
+        "japanese": "～出身（中国出身）",
+        "reading": "～しゅっしん（ちゅうごくしゅっしん）",
+        "indonesian": "berasal dari ~ (cth : berasal dari Tiongkok)"
+      },
+      {
+        "japanese": "手続き",
+        "reading": "てつづき",
+        "indonesian": "prosedur"
+      },
+      {
+        "japanese": "生活",
+        "reading": "せいかつ",
+        "indonesian": "kehidupan"
+      },
+      {
+        "japanese": "いろいろ（な）",
+        "reading": "いろいろ（な）",
+        "indonesian": "bermacam-macam; berbagai"
+      },
+      {
+        "japanese": "何でも",
+        "reading": "なんでも",
+        "indonesian": "apapun"
+      },
+      {
+        "japanese": "～でよかったら（私でよかったら）",
+        "reading": "～でよかったら（わたしでよかったら）",
+        "indonesian": "jika~ berkenan / tidak masalah (cth : jika saya diperkenankan)"
+      },
+      {
+        "japanese": "いつでも",
+        "reading": "いつでも",
+        "indonesian": "kapanpun"
+      },
+      {
+        "japanese": "担当",
+        "reading": "たんとう",
+        "indonesian": "bertanggung jawab; penanggung jawab"
+      },
+      {
+        "japanese": "申す",
+        "reading": "もうす",
+        "indonesian": "bernama; dipanggil sebagai (nama)"
+      },
+      {
+        "japanese": "呼ぶ",
+        "reading": "よぶ",
+        "indonesian": "memanggil"
+      },
+      {
+        "japanese": "一生懸命",
+        "reading": "いっしょうけんめい",
+        "indonesian": "bekerja keras"
+      },
+      {
+        "japanese": "がんばる",
+        "reading": "がんばる",
+        "indonesian": "berusaha; bekerja keras"
+      },
+      {
+        "japanese": "J-POP",
+        "reading": "じぇーぽっぷ",
+        "indonesian": "musik pop Jepang; japanese pop music"
+      },
+      {
+        "japanese": "がんばります",
+        "reading": "がんばります",
+        "indonesian": "Saya akan berusaha / bekerja keras sebaik mungkin"
+      },
+      {
+        "japanese": "Perfume",
+        "reading": "ぱふゅーむ",
+        "indonesian": "Perfume (kelompok musik pop Jepang beraliran techno-pop yang terdiri dari 3 orang penyanyi wanita)"
+      },
+      {
+        "japanese": "方角",
+        "reading": "ほうがく",
+        "indonesian": "arah"
+      },
+      {
+        "japanese": "北",
+        "reading": "きた",
+        "indonesian": "utara"
+      },
+      {
+        "japanese": "東",
+        "reading": "ひがし",
+        "indonesian": "timur"
+      },
+      {
+        "japanese": "南",
+        "reading": "みなみ",
+        "indonesian": "selatan"
+      },
+      {
+        "japanese": "西",
+        "reading": "にし",
+        "indonesian": "barat"
+      },
+      {
+        "japanese": "自然",
+        "reading": "しぜん",
+        "indonesian": "alam"
+      },
+      {
+        "japanese": "川",
+        "reading": "かわ",
+        "indonesian": "sungai"
+      },
+      {
+        "japanese": "島",
+        "reading": "しま",
+        "indonesian": "pulau"
+      },
+      {
+        "japanese": "森",
+        "reading": "もり",
+        "indonesian": "hutan"
+      },
+      {
+        "japanese": "ジャングル",
+        "reading": "じゃんぐる",
+        "indonesian": "hutan rimba; hutan belantara"
+      },
+      {
+        "japanese": "草原",
+        "reading": "そうげん",
+        "indonesian": "padang rumput"
+      },
+      {
+        "japanese": "砂漠",
+        "reading": "さばく",
+        "indonesian": "padang pasir"
+      },
+      {
+        "japanese": "高原",
+        "reading": "こうげん",
+        "indonesian": "dataran tinggi"
+      },
+      {
+        "japanese": "首都",
+        "reading": "しゅと",
+        "indonesian": "ibu kota"
+      },
+      {
+        "japanese": "観光地",
+        "reading": "かんこうち",
+        "indonesian": "destinasi wisata; tempat wisata"
+      },
+      {
+        "japanese": "モンゴル",
+        "reading": "もんごる",
+        "indonesian": "Mongolia"
+      },
+      {
+        "japanese": "のんびりしている",
+        "reading": "のんびりしている",
+        "indonesian": "santai; bersantai"
+      },
+      {
+        "japanese": "都会",
+        "reading": "とかい",
+        "indonesian": "kota"
+      },
+      {
+        "japanese": "畑",
+        "reading": "はたけ",
+        "indonesian": "ladang"
+      },
+      {
+        "japanese": "観光客",
+        "reading": "かんこうきゃく",
+        "indonesian": "turis; wisatawan"
+      },
+      {
+        "japanese": "大勢",
+        "reading": "おおぜい",
+        "indonesian": "banyak"
+      },
+      {
+        "japanese": "お客さん",
+        "reading": "おきゃくさん",
+        "indonesian": "tamu; pengunjung"
+      },
+      {
+        "japanese": "テント",
+        "reading": "てんと",
+        "indonesian": "tenda"
+      },
+      {
+        "japanese": "違います",
+        "reading": "ちがいます",
+        "indonesian": "berbeda"
+      },
+      {
+        "japanese": "セブ",
+        "reading": "せぶ",
+        "indonesian": "Cebu (Kota di Filipina)"
+      },
+      {
+        "japanese": "ウランバートル",
+        "reading": "うらんばーとる",
+        "indonesian": "Ulan Bator (Ibu kota Mongolia)"
+      },
+      {
+        "japanese": "ホーチミン",
+        "reading": "ほーちみん",
+        "indonesian": "Ho Chi Minh (Kota di Vietnam)"
+      },
+      {
+        "japanese": "ウォノソボ",
+        "reading": "うぉのそぼ",
+        "indonesian": "Wonosobo (Kota di Jawa Tengah)"
+      },
+      {
+        "japanese": "セブ島",
+        "reading": "せぶとう",
+        "indonesian": "Pulau Cebu"
+      },
+      {
+        "japanese": "自己紹介",
+        "reading": "じこしょうかい",
+        "indonesian": "perkenalan diri"
+      },
+      {
+        "japanese": "猫",
+        "reading": "ねこ",
+        "indonesian": "kucing"
+      },
+      {
+        "japanese": "グループ",
+        "reading": "ぐるーぷ",
+        "indonesian": "grup; kelompok"
+      },
+      {
+        "japanese": "コミュニケーションする",
+        "reading": "こみゅにけーしょんする",
+        "indonesian": "berkomunikasi"
+      },
+      {
+        "japanese": "インド料理",
+        "reading": "いんどりょうり",
+        "indonesian": "masakan khas India"
+      },
+      {
+        "japanese": "食べ歩き",
+        "reading": "たべあるき",
+        "indonesian": "wisata kuliner (di berbagai daerah & tempat)"
+      },
+      {
+        "japanese": "ニックネーム",
+        "reading": "にっくねーむ",
+        "indonesian": "nama panggilan"
+      },
+      {
+        "japanese": "バンコク",
+        "reading": "ばんこく",
+        "indonesian": "Bangkok (Ibu kota Thailand)"
+      },
+      {
+        "japanese": "アニソン",
+        "reading": "あにそん",
+        "indonesian": "ani-son (anime song); lagu film animasi"
+      }
+    ]
+  }
+}
