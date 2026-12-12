@@ -287,6 +287,378 @@
         "reading": "あにそん",
         "indonesian": "ani-son (anime song); lagu film animasi"
       }
+    ],
+    "2": [
+      {
+        "japanese": "髪",
+        "reading": "かみ",
+        "indonesian": "rambut"
+      },
+      {
+        "japanese": "髪が長い",
+        "reading": "かみがながい",
+        "indonesian": "rambut panjang"
+      },
+      {
+        "japanese": "髪が短い",
+        "reading": "かみがみじかい",
+        "indonesian": "rambut pendek"
+      },
+      {
+        "japanese": "背",
+        "reading": "せ",
+        "indonesian": "tinggi badan"
+      },
+      {
+        "japanese": "背が高い",
+        "reading": "せがたかい",
+        "indonesian": "(badan) tinggi"
+      },
+      {
+        "japanese": "座る",
+        "reading": "すわる",
+        "indonesian": "duduk"
+      },
+      {
+        "japanese": "立つ",
+        "reading": "たつ",
+        "indonesian": "berdiri"
+      },
+      {
+        "japanese": "かぶる（帽子をかぶる）",
+        "reading": "かぶる（ぼうしをかぶる）",
+        "indonesian": "memakai; mengenakan (cth : memakai topi)"
+      },
+      {
+        "japanese": "ピアス",
+        "reading": "ぴあす",
+        "indonesian": "anting-anting"
+      },
+      {
+        "japanese": "する（ピアスをする）",
+        "reading": "する（ぴあすをする）",
+        "indonesian": "memakai; mengenakan (cth : mengenakan anting-anting)"
+      },
+      {
+        "japanese": "ワンピース",
+        "reading": "わんぴーす",
+        "indonesian": "baju terusan"
+      },
+      {
+        "japanese": "着る",
+        "reading": "きる",
+        "indonesian": "memakai; mengenakan (pakaian)"
+      },
+      {
+        "japanese": "はく（くつをはく）",
+        "reading": "はく（くつをはく）",
+        "indonesian": "memakai; mengenakan (cth : memakai sepatu)"
+      },
+      {
+        "japanese": "めがね",
+        "reading": "めがね",
+        "indonesian": "kacamata"
+      },
+      {
+        "japanese": "かける（めがねをかける）",
+        "reading": "かける（めがねをかける）",
+        "indonesian": "memakai; mengenakan (cth : memakai kacamata)"
+      },
+      {
+        "japanese": "ひげ",
+        "reading": "ひげ",
+        "indonesian": "jenggot"
+      },
+      {
+        "japanese": "はやす（ひげをはやす）",
+        "reading": "はやす（ひげをはやす）",
+        "indonesian": "menumbuhkan (cth : menumbuhkan jenggot)"
+      },
+      {
+        "japanese": "シャツ",
+        "reading": "しゃつ",
+        "indonesian": "kemeja"
+      },
+      {
+        "japanese": "ズボン",
+        "reading": "ずぼん",
+        "indonesian": "celana panjang"
+      },
+      {
+        "japanese": "赤い",
+        "reading": "あかい",
+        "indonesian": "merah"
+      },
+      {
+        "japanese": "白い",
+        "reading": "しろい",
+        "indonesian": "putih"
+      },
+      {
+        "japanese": "黄色い",
+        "reading": "きいろい",
+        "indonesian": "kuning"
+      },
+      {
+        "japanese": "青い",
+        "reading": "あおい",
+        "indonesian": "biru"
+      },
+      {
+        "japanese": "黒い",
+        "reading": "くろい",
+        "indonesian": "hitam"
+      },
+      {
+        "japanese": "男の人",
+        "reading": "おとこのひと",
+        "indonesian": "pria"
+      },
+      {
+        "japanese": "ジャンパー",
+        "reading": "じゃんぱー",
+        "indonesian": "jaket"
+      },
+      {
+        "japanese": "ほら",
+        "reading": "ほら",
+        "indonesian": "Lihat (lah).."
+      },
+      {
+        "japanese": "やさしい",
+        "reading": "やさしい",
+        "indonesian": "baik hati"
+      },
+      {
+        "japanese": "きびしい",
+        "reading": "きびしい",
+        "indonesian": "tegas"
+      },
+      {
+        "japanese": "こわい",
+        "reading": "こわい",
+        "indonesian": "seram"
+      },
+      {
+        "japanese": "忙しい",
+        "reading": "いそがしい",
+        "indonesian": "sibuk"
+      },
+      {
+        "japanese": "まじめ（な）",
+        "reading": "まじめ（な）",
+        "indonesian": "rajin"
+      },
+      {
+        "japanese": "元気（な）",
+        "reading": "げんき（な）",
+        "indonesian": "energik; bersemangat"
+      },
+      {
+        "japanese": "恋人",
+        "reading": "こいびと",
+        "indonesian": "pacar; kekasih"
+      },
+      {
+        "japanese": "孫",
+        "reading": "まご",
+        "indonesian": "cucu"
+      },
+      {
+        "japanese": "この間",
+        "reading": "このあいだ",
+        "indonesian": "beberapa waktu lalu"
+      },
+      {
+        "japanese": "赤ちゃん",
+        "reading": "あかちゃん",
+        "indonesian": "bayi"
+      },
+      {
+        "japanese": "泣く",
+        "reading": "なく",
+        "indonesian": "menangis"
+      },
+      {
+        "japanese": "今度",
+        "reading": "こんど",
+        "indonesian": "kali ini"
+      },
+      {
+        "japanese": "見た目",
+        "reading": "みため",
+        "indonesian": "penampilan"
+      },
+      {
+        "japanese": "遅くまで",
+        "reading": "おそくまで",
+        "indonesian": "sampai larut malam"
+      },
+      {
+        "japanese": "心配（な）",
+        "reading": "しんぱい（な）",
+        "indonesian": "khawatir"
+      },
+      {
+        "japanese": "かっこいい",
+        "reading": "かっこいい",
+        "indonesian": "keren"
+      },
+      {
+        "japanese": "歌",
+        "reading": "うた",
+        "indonesian": "menyanyi"
+      },
+      {
+        "japanese": "演技",
+        "reading": "えんぎ",
+        "indonesian": "berakting"
+      },
+      {
+        "japanese": "ダンス",
+        "reading": "だんす",
+        "indonesian": "berdansa; menari"
+      },
+      {
+        "japanese": "上手（な）",
+        "reading": "じょうず（な）",
+        "indonesian": "mahir; pandai"
+      },
+      {
+        "japanese": "歌手",
+        "reading": "かしゅ",
+        "indonesian": "penyanyi"
+      },
+      {
+        "japanese": "だれか",
+        "reading": "だれか",
+        "indonesian": "seseorang"
+      },
+      {
+        "japanese": "引退する",
+        "reading": "いんたいする",
+        "indonesian": "pensiun"
+      },
+      {
+        "japanese": "今でも",
+        "reading": "いまでも",
+        "indonesian": "bahkan sekarang"
+      },
+      {
+        "japanese": "俳優",
+        "reading": "はいゆう",
+        "indonesian": "aktor"
+      },
+      {
+        "japanese": "そんな",
+        "reading": "そんな",
+        "indonesian": "seperti itu"
+      },
+      {
+        "japanese": "きっかけ",
+        "reading": "きっかけ",
+        "indonesian": "hal yang memicu /mendorong / membuat jadi (suka)"
+      },
+      {
+        "japanese": "映画祭",
+        "reading": "えいがさい",
+        "indonesian": "festival film"
+      },
+      {
+        "japanese": "世界中",
+        "reading": "せかいじゅう",
+        "indonesian": "seluruh dunia"
+      },
+      {
+        "japanese": "ファン",
+        "reading": "ふぁん",
+        "indonesian": "fan; penggemar"
+      },
+      {
+        "japanese": "安室奈美恵",
+        "reading": "あむろなみえ",
+        "indonesian": "Amuro Namie (penyanyi berkebangsaan Jepang)"
+      },
+      {
+        "japanese": "三船敏郎",
+        "reading": "みふねとしろう",
+        "indonesian": "Mifune Toshiro (aktor berkebangsaan Jepang)"
+      },
+      {
+        "japanese": "七人の侍",
+        "reading": "しちにんのさむらい",
+        "indonesian": "Seven Samurai (sebuah film karya sutradara Kurosawa Akira)"
+      },
+      {
+        "japanese": "まず",
+        "reading": "まず",
+        "indonesian": "mula-mula"
+      },
+      {
+        "japanese": "金色",
+        "reading": "きんいろ",
+        "indonesian": "warna keemasan"
+      },
+      {
+        "japanese": "驚く",
+        "reading": "おどろく",
+        "indonesian": "terkejut"
+      },
+      {
+        "japanese": "明るい",
+        "reading": "あかるい",
+        "indonesian": "terang"
+      },
+      {
+        "japanese": "びっくりする",
+        "reading": "びっくりする",
+        "indonesian": "kaget"
+      },
+      {
+        "japanese": "ハイキング",
+        "reading": "はいきんぐ",
+        "indonesian": "hiking"
+      },
+      {
+        "japanese": "できれば",
+        "reading": "できれば",
+        "indonesian": "bila memungkinkan"
+      },
+      {
+        "japanese": "シリーズ",
+        "reading": "しりーず",
+        "indonesian": "seri; rangkaian"
+      },
+      {
+        "japanese": "おとなりさん",
+        "reading": "おとなりさん",
+        "indonesian": "tetangga"
+      },
+      {
+        "japanese": "簡単に",
+        "reading": "かんたんに",
+        "indonesian": "dengan mudah"
+      },
+      {
+        "japanese": "ヤンゴン",
+        "reading": "やんごん",
+        "indonesian": "Yangon"
+      },
+      {
+        "japanese": "パゴダ",
+        "reading": "ぱごだ",
+        "indonesian": "pagoda"
+      },
+      {
+        "japanese": "増える",
+        "reading": "ふえる",
+        "indonesian": "bertambah"
+      },
+      {
+        "japanese": "交流協会",
+        "reading": "こうりゅうきょうかい",
+        "indonesian": "asosiasi pertukaran"
+      }
     ]
   }
 }
