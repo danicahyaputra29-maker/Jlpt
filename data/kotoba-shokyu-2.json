@@ -8629,6 +8629,258 @@
         "reading": "かんしゃする",
         "indonesian": "menghargai; berterima kasih"
       }
+    ],
+    "18": [
+      {
+        "japanese": "将来",
+        "reading": "しょうらい",
+        "indonesian": "masa depan"
+      },
+      {
+        "japanese": "夢",
+        "reading": "ゆめ",
+        "indonesian": "mimpi"
+      },
+      {
+        "japanese": "希望",
+        "reading": "きぼう",
+        "indonesian": "harapan; keinginan"
+      },
+      {
+        "japanese": "作る（会社を作る）",
+        "reading": "つくる（かいしゃをつくる）",
+        "indonesian": "membuat; memulai (cth: memulai perusahaan)"
+      },
+      {
+        "japanese": "就職する",
+        "reading": "しゅうしょくする",
+        "indonesian": "mendapatkan pekerjaan di perusahaan"
+      },
+      {
+        "japanese": "持つ（店を持つ）",
+        "reading": "もつ（みせをもつ）",
+        "indonesian": "memiliki; mempunyai (cth: memiliki toko sendiri)"
+      },
+      {
+        "japanese": "稼ぐ（お金を稼ぐ）",
+        "reading": "かせぐ（おかねをかせぐ）",
+        "indonesian": "mengumpulkan; mendapatkan (cth: mengumpulkan uang)"
+      },
+      {
+        "japanese": "貯金する",
+        "reading": "ちょきんする",
+        "indonesian": "menabung"
+      },
+      {
+        "japanese": "結婚する",
+        "reading": "けっこんする",
+        "indonesian": "menikah"
+      },
+      {
+        "japanese": "建てる（家を建てる）",
+        "reading": "たてる（いえをたてる）",
+        "indonesian": "membangun; mendirikan (cth: membangun rumah)"
+      },
+      {
+        "japanese": "進学する",
+        "reading": "しんがくする",
+        "indonesian": "melanjutkan pendidikan ke tingkat yang lebih tinggi"
+      },
+      {
+        "japanese": "留学する",
+        "reading": "りゅうがくする",
+        "indonesian": "belajar di luar negeri"
+      },
+      {
+        "japanese": "のんびり",
+        "reading": "のんびり",
+        "indonesian": "dengan santai"
+      },
+      {
+        "japanese": "暮らす",
+        "reading": "くらす",
+        "indonesian": "menjalani hidup"
+      },
+      {
+        "japanese": "ずっと",
+        "reading": "ずっと",
+        "indonesian": "selamanya"
+      },
+      {
+        "japanese": "住む",
+        "reading": "すむ",
+        "indonesian": "hidup; tinggal"
+      },
+      {
+        "japanese": "働く",
+        "reading": "はたらく",
+        "indonesian": "bekerja"
+      },
+      {
+        "japanese": "職人",
+        "reading": "しょくにん",
+        "indonesian": "(seorang) ahli; profesional; perajin"
+      },
+      {
+        "japanese": "ガイド",
+        "reading": "がいど",
+        "indonesian": "pemandu"
+      },
+      {
+        "japanese": "通訳",
+        "reading": "つうやく",
+        "indonesian": "penerjemah; juru bahasa"
+      },
+      {
+        "japanese": "日本語教師",
+        "reading": "にほんごきょうし",
+        "indonesian": "guru / pengajar bahasa Jepang"
+      },
+      {
+        "japanese": "なる（職人になる）",
+        "reading": "なる（しょくにんになる）",
+        "indonesian": "menjadi (cth: menjadi seorang ahli)"
+      },
+      {
+        "japanese": "自動車",
+        "reading": "じどうしゃ",
+        "indonesian": "mobil"
+      },
+      {
+        "japanese": "整備",
+        "reading": "せいび",
+        "indonesian": "perawatan"
+      },
+      {
+        "japanese": "役に立つ",
+        "reading": "やくにたつ",
+        "indonesian": "berguna; bermanfaat"
+      },
+      {
+        "japanese": "そのために",
+        "reading": "そのために",
+        "indonesian": "untuk mencapai itu; untuk itu"
+      },
+      {
+        "japanese": "技術",
+        "reading": "ぎじゅつ",
+        "indonesian": "teknik"
+      },
+      {
+        "japanese": "がんばる",
+        "reading": "がんばる",
+        "indonesian": "bekerja keras"
+      },
+      {
+        "japanese": "暮らし",
+        "reading": "くらし",
+        "indonesian": "kehidupan"
+      },
+      {
+        "japanese": "うまくいく",
+        "reading": "うまくいく",
+        "indonesian": "berjalan lancar; sukses"
+      },
+      {
+        "japanese": "周りの人",
+        "reading": "まわりのひと",
+        "indonesian": "orang-orang di sekitar diri sendiri"
+      },
+      {
+        "japanese": "若者",
+        "reading": "わかもの",
+        "indonesian": "pemuda"
+      },
+      {
+        "japanese": "卒業する",
+        "reading": "そつぎょうする",
+        "indonesian": "lulus"
+      },
+      {
+        "japanese": "別の",
+        "reading": "べつの",
+        "indonesian": "～ yang lain"
+      },
+      {
+        "japanese": "広げる",
+        "reading": "ひろげる",
+        "indonesian": "memperluas"
+      },
+      {
+        "japanese": "もともと",
+        "reading": "もともと",
+        "indonesian": "aslinya; awalnya"
+      },
+      {
+        "japanese": "募集",
+        "reading": "ぼしゅう",
+        "indonesian": "perekrutan"
+      },
+      {
+        "japanese": "応募する",
+        "reading": "おうぼする",
+        "indonesian": "melamar (pekerjaan)"
+      },
+      {
+        "japanese": "続ける",
+        "reading": "つづける",
+        "indonesian": "melanjutkan"
+      },
+      {
+        "japanese": "とにかく",
+        "reading": "とにかく",
+        "indonesian": "pokoknya; bagaimanapun juga"
+      },
+      {
+        "japanese": "ストレス",
+        "reading": "すとれす",
+        "indonesian": "stres"
+      },
+      {
+        "japanese": "知り合う",
+        "reading": "しりあう",
+        "indonesian": "berkenalan"
+      },
+      {
+        "japanese": "最後",
+        "reading": "さいご",
+        "indonesian": "terakhir"
+      },
+      {
+        "japanese": "ひとこと",
+        "reading": "ひとこと",
+        "indonesian": "sepatah kata"
+      },
+      {
+        "japanese": "～始める（働き始める）",
+        "reading": "～はじめる（はたらきはじめる）",
+        "indonesian": "mulai ～ (cth: mulai bekerja)"
+      },
+      {
+        "japanese": "下手（な）",
+        "reading": "へた（な）",
+        "indonesian": "tidak pandai; tidak mahir"
+      },
+      {
+        "japanese": "失敗する",
+        "reading": "しっぱいする",
+        "indonesian": "gagal; berbuat salah"
+      },
+      {
+        "japanese": "工業",
+        "reading": "こうぎょう",
+        "indonesian": "industri"
+      },
+      {
+        "japanese": "親切にする",
+        "reading": "しんせつにする",
+        "indonesian": "bersikap baik hati; memperlakukan (seseorang) dengan ramah"
+      },
+      {
+        "japanese": "助ける",
+        "reading": "たすける",
+        "indonesian": "menolong; membantu"
+      }
     ]
   }
 }
