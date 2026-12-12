@@ -48,6 +48,7 @@ h1{font-size:26px;margin:8px 0}h2{font-size:21px}h3{font-size:17px;margin:22px 0
 .k-mode strong{font-size:15px}
 .k-mode small{font-size:12px;line-height:1.45}
 .k-mode-link{margin-top:auto;color:var(--ac);font-size:12px;font-weight:700}
+.k-mode-disabled{opacity:.55;cursor:not-allowed;background:var(--bg)}
 .k-progress-head{display:flex;justify-content:space-between;margin:16px 2px 7px;color:var(--mut);font-size:13px}
 .k-progress-head strong{color:var(--ink);font-variant-numeric:tabular-nums}
 .k-progress{height:6px;overflow:hidden;border-radius:20px;background:var(--ln)}
