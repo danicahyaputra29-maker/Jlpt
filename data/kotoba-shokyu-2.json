@@ -6345,7 +6345,7 @@
     "14": [
       {
         "japanese": "サービス",
-        "reading": "さーびす",
+        "reading": "サービス",
         "indonesian": "layanan"
       },
       {
@@ -6375,12 +6375,12 @@
       },
       {
         "japanese": "クリーニング店",
-        "reading": "くりーにんぐてん",
+        "reading": "クリーニングてん",
         "indonesian": "layanan dry cleaning (cuci kering)"
       },
       {
         "japanese": "コインランドリー",
-        "reading": "こいんらんどりー",
+        "reading": "コインランドリー",
         "indonesian": "layanan laundry koin"
       },
       {
@@ -6395,27 +6395,27 @@
       },
       {
         "japanese": "携帯ショップ",
-        "reading": "けいたいしょっぷ",
+        "reading": "けいたいショップ",
         "indonesian": "pusat penjualan ponsel / handphone"
       },
       {
         "japanese": "スマホ修理店",
-        "reading": "すまほしゅうりてん",
+        "reading": "スマホしゅうりてん",
         "indonesian": "layanan perbaikan ponsel"
       },
       {
         "japanese": "リサイクルショップ",
-        "reading": "りさいくるしょっぷ",
+        "reading": "リサイクルショップ",
         "indonesian": "layanan recycle / daur ulang"
       },
       {
         "japanese": "クリーニング",
-        "reading": "くりーにんぐ",
+        "reading": "クリーニング",
         "indonesian": "layanan laundry dry cleaning (cuci kering)"
       },
       {
         "japanese": "シミ",
-        "reading": "しみ",
+        "reading": "シミ",
         "indonesian": "noda"
       },
       {
@@ -6425,7 +6425,7 @@
       },
       {
         "japanese": "シミ抜き",
-        "reading": "しみぬき",
+        "reading": "シミぬき",
         "indonesian": "menghilangkan noda"
       },
       {
@@ -6455,12 +6455,12 @@
       },
       {
         "japanese": "タイヤ",
-        "reading": "たいや",
+        "reading": "タイヤ",
         "indonesian": "ban"
       },
       {
         "japanese": "キャップ",
-        "reading": "きゃっぷ",
+        "reading": "キャップ",
         "indonesian": "penutup"
       },
       {
@@ -6550,7 +6550,7 @@
       },
       {
         "japanese": "キャッシュカード",
-        "reading": "きゃっしゅかーど",
+        "reading": "キャッシュカード",
         "indonesian": "kartu ATM; kartu debet"
       },
       {
@@ -6625,12 +6625,12 @@
       },
       {
         "japanese": "ポストに入れる",
-        "reading": "ぽすとにいれる",
+        "reading": "ポストにいれる",
         "indonesian": "mengirim via pos"
       },
       {
         "japanese": "インターネット",
-        "reading": "いんたーねっと",
+        "reading": "インターネット",
         "indonesian": "internet"
       },
       {
@@ -6690,7 +6690,7 @@
       },
       {
         "japanese": "マイナンバーカード",
-        "reading": "まいなんばーかーど",
+        "reading": "マイナンバーカード",
         "indonesian": "kartu nomor individu"
       },
       {
@@ -6780,7 +6780,7 @@
       },
       {
         "japanese": "～mm",
-        "reading": "～みり",
+        "reading": "～ミリ",
         "indonesian": "～ milimeter"
       },
       {
@@ -6790,7 +6790,7 @@
       },
       {
         "japanese": "バリカン",
-        "reading": "ばりかん",
+        "reading": "バリカン",
         "indonesian": "mesin pencukur rambut (hair clippers)"
       },
       {
@@ -6825,7 +6825,7 @@
       },
       {
         "japanese": "カット",
-        "reading": "かっと",
+        "reading": "カット",
         "indonesian": "potong rambut"
       },
       {
@@ -6860,7 +6860,7 @@
       },
       {
         "japanese": "シャンプー台",
-        "reading": "しゃんぷーだい",
+        "reading": "シャンプーだい",
         "indonesian": "tempat mencuci rambut; tempat sampo"
       },
       {
@@ -6885,17 +6885,17 @@
       },
       {
         "japanese": "カラー",
-        "reading": "からー",
+        "reading": "カラー",
         "indonesian": "pewarnaan"
       },
       {
         "japanese": "パーマ",
-        "reading": "ぱーま",
+        "reading": "パーマ",
         "indonesian": "pengeritingan"
       },
       {
         "japanese": "トリートメント",
-        "reading": "とりーとめんと",
+        "reading": "トリートメント",
         "indonesian": "perawatan"
       },
       {
@@ -6935,7 +6935,7 @@
       },
       {
         "japanese": "生活ガイドブック",
-        "reading": "せいかつがいどぶっく",
+        "reading": "せいかつガイドブック",
         "indonesian": "buku pedoman kehidupan"
       },
       {
@@ -6945,7 +6945,7 @@
       },
       {
         "japanese": "交流イベント",
-        "reading": "こうりゅういべんと",
+        "reading": "こうりゅうイベント",
         "indonesian": "acara / kegiatan sosial"
       },
       {
@@ -6955,7 +6955,7 @@
       },
       {
         "japanese": "ビザ",
-        "reading": "びざ",
+        "reading": "ビザ",
         "indonesian": "visa"
       },
       {
@@ -6995,7 +6995,7 @@
       },
       {
         "japanese": "センター",
-        "reading": "せんたー",
+        "reading": "センター",
         "indonesian": "pusat"
       },
       {
@@ -7010,7 +7010,7 @@
       },
       {
         "japanese": "個人レッスン",
-        "reading": "こじんれっすん",
+        "reading": "こじんレッスン",
         "indonesian": "kelas privat"
       }
     ],
