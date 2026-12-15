@@ -1210,7 +1210,7 @@
       },
       {
         "japanese": "ベトナム料理",
-        "reading": "べとなむりょうり",
+        "reading": "ベトナムりょうり",
         "indonesian": "masakan khas Vietnam"
       },
       {
@@ -1285,7 +1285,7 @@
       },
       {
         "japanese": "かける（ソースをかける）",
-        "reading": "かける（そーすをかける）",
+        "reading": "かける（ソースをかける）",
         "indonesian": "menuangkan (cth: menuangkan saus)"
       },
       {
@@ -1315,7 +1315,7 @@
       },
       {
         "japanese": "シュウマイ",
-        "reading": "しゅうまい",
+        "reading": "シュウマイ",
         "indonesian": "shumai (hidangan pangsit daging khas Tiongkok)"
       },
       {
@@ -1325,7 +1325,7 @@
       },
       {
         "japanese": "トマト",
-        "reading": "とまと",
+        "reading": "トマト",
         "indonesian": "tomat"
       },
       {
@@ -1365,7 +1365,7 @@
       },
       {
         "japanese": "皮（トマトの皮）",
-        "reading": "かわ（とまとのかわ）",
+        "reading": "かわ（トマトのかわ）",
         "indonesian": "kulit (cth: kulit tomat)"
       },
       {
@@ -1400,7 +1400,7 @@
       },
       {
         "japanese": "ポン酢",
-        "reading": "ぽんず",
+        "reading": "ポンず",
         "indonesian": "cuka ponzu (saus berbasis lemon)"
       },
       {
@@ -1430,12 +1430,12 @@
       },
       {
         "japanese": "スパイス",
-        "reading": "すぱいす",
+        "reading": "スパイス",
         "indonesian": "rempah-rempah"
       },
       {
         "japanese": "ソース",
-        "reading": "そーす",
+        "reading": "ソース",
         "indonesian": "saus"
       },
       {
@@ -1490,7 +1490,7 @@
       },
       {
         "japanese": "サラダ",
-        "reading": "さらだ",
+        "reading": "サラダ",
         "indonesian": "selada"
       },
       {
@@ -1505,22 +1505,22 @@
       },
       {
         "japanese": "フェイジョアーダ",
-        "reading": "ふぇいじょあーだ",
+        "reading": "フェイジョアーダ",
         "indonesian": "feijoada (masakan khas Brazil)"
       },
       {
         "japanese": "モモ",
-        "reading": "もも",
+        "reading": "モモ",
         "indonesian": "momo (masakan khas Nepal)"
       },
       {
         "japanese": "ガドガド",
-        "reading": "がどがど",
+        "reading": "ガドガド",
         "indonesian": "gado-gado (masakan khas Indonesia)"
       },
       {
         "japanese": "麻花",
-        "reading": "まーほあ",
+        "reading": "マーホア",
         "indonesian": "mahua (penganan / kudapan khas Tiongkok)"
       },
       {
@@ -1540,7 +1540,7 @@
       },
       {
         "japanese": "ピーナッツソース",
-        "reading": "ぴーなっつそーす",
+        "reading": "ピーナッツソース",
         "indonesian": "saus kacang"
       },
       {
@@ -1580,7 +1580,7 @@
       },
       {
         "japanese": "ボリューム",
-        "reading": "ぼりゅーむ",
+        "reading": "ボリューム",
         "indonesian": "porsi (banyaknya)"
       },
       {
@@ -1595,7 +1595,7 @@
       },
       {
         "japanese": "リーズナブル（な）",
-        "reading": "りーずなぶる（な）",
+        "reading": "リーズナブル（な）",
         "indonesian": "masuk akal"
       },
       {
@@ -1605,7 +1605,7 @@
       },
       {
         "japanese": "煮込みハンバーグ",
-        "reading": "にこみはんばーぐ",
+        "reading": "にこみハンバーグ",
         "indonesian": "stewed hamburger steak (semur bistik hamburger)"
       },
       {
