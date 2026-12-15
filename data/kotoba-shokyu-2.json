@@ -3203,7 +3203,7 @@
     "8": [
       {
         "japanese": "イベント会場",
-        "reading": "いべんとかいじょう",
+        "reading": "イベントかいじょう",
         "indonesian": "tempat acara / kegiatan"
       },
       {
@@ -3213,12 +3213,12 @@
       },
       {
         "japanese": "ステージ",
-        "reading": "すてーじ",
+        "reading": "ステージ",
         "indonesian": "panggung"
       },
       {
         "japanese": "パフォーマンス",
-        "reading": "ぱふぉーまんす",
+        "reading": "パフォーマンス",
         "indonesian": "penampilan"
       },
       {
@@ -3228,22 +3228,22 @@
       },
       {
         "japanese": "～コーナー",
-        "reading": "～こーなー",
+        "reading": "～コーナー",
         "indonesian": "gerai / konter ～"
       },
       {
         "japanese": "スピーチコンテスト",
-        "reading": "すぴーちこんてすと",
+        "reading": "スピーチコンテスト",
         "indonesian": "kontes / lomba pidato"
       },
       {
         "japanese": "～コンテスト",
-        "reading": "～こんてすと",
+        "reading": "～コンテスト",
         "indonesian": "kontes / lomba ～"
       },
       {
         "japanese": "カラオケ",
-        "reading": "からおけ",
+        "reading": "カラオケ",
         "indonesian": "karaoke"
       },
       {
@@ -3258,7 +3258,7 @@
       },
       {
         "japanese": "～デモンストレーション",
-        "reading": "～でもんすとれーしょん",
+        "reading": "～デモンストレーション",
         "indonesian": "peragaan ～"
       },
       {
@@ -3278,17 +3278,17 @@
       },
       {
         "japanese": "ファッションショー",
-        "reading": "ふぁっしょんしょー",
+        "reading": "ファッションショー",
         "indonesian": "fashion show (peragaan busana)"
       },
       {
         "japanese": "～ショー",
-        "reading": "～しょー",
+        "reading": "～ショー",
         "indonesian": "pertunjukan; peragaan ～"
       },
       {
         "japanese": "スタンプラリー",
-        "reading": "すたんぷらりー",
+        "reading": "スタンプラリー",
         "indonesian": "mengoleksi stempel"
       },
       {
@@ -3303,7 +3303,7 @@
       },
       {
         "japanese": "交流プラザ",
-        "reading": "こうりゅうぷらざ",
+        "reading": "こうりゅうプラザ",
         "indonesian": "exchange plaza (ruang pertemuan / ruang pertukaran)"
       },
       {
@@ -3333,7 +3333,7 @@
       },
       {
         "japanese": "フラダンス",
-        "reading": "ふらだんす",
+        "reading": "フラダンス",
         "indonesian": "tarian Hula / Hula-Hula (tarian khas Hawaii)"
       },
       {
@@ -3343,17 +3343,17 @@
       },
       {
         "japanese": "ワールドマーケット",
-        "reading": "わーるどまーけっと",
+        "reading": "ワールドマーケット",
         "indonesian": "world market; pasar aneka barang dunia"
       },
       {
         "japanese": "トルコ",
-        "reading": "とるこ",
+        "reading": "トルコ",
         "indonesian": "Turki"
       },
       {
         "japanese": "ペルー",
-        "reading": "ぺるー",
+        "reading": "ペルー",
         "indonesian": "Peru"
       },
       {
@@ -3378,22 +3378,22 @@
       },
       {
         "japanese": "ガーナ",
-        "reading": "がーな",
+        "reading": "ガーナ",
         "indonesian": "Ghana"
       },
       {
         "japanese": "フェアトレード",
-        "reading": "ふぇあとれーど",
+        "reading": "フェアトレード",
         "indonesian": "fair trade (perdagangan adil)"
       },
       {
         "japanese": "外国人支援ネットワーク",
-        "reading": "がいこくじんしえんねっとわーく",
+        "reading": "がいこくじんしえんネットワーク",
         "indonesian": "jaringan dukungan bagi orang asing"
       },
       {
         "japanese": "ピニャータ",
-        "reading": "ぴにゃーた",
+        "reading": "ピニャータ",
         "indonesian": "pinata (benda yang menjadi simbol tradisi saat anak-anak di Meksiko berulang tahun)"
       },
       {
@@ -3403,7 +3403,7 @@
       },
       {
         "japanese": "中国ゴマ",
-        "reading": "ちゅうごくごま",
+        "reading": "ちゅうごくゴマ",
         "indonesian": "diabolo (semacam mainan yoyo khas Tiongkok)"
       },
       {
@@ -3463,7 +3463,7 @@
       },
       {
         "japanese": "プロ",
-        "reading": "ぷろ",
+        "reading": "プロ",
         "indonesian": "profesional"
       },
       {
@@ -3473,7 +3473,7 @@
       },
       {
         "japanese": "出る（カラオケ大会に出る）",
-        "reading": "でる（からおけたいかいにでる）",
+        "reading": "でる（カラオケたいかいにでる）",
         "indonesian": "berpartisipasi (cth: berpartisipasi pada kompetisi karaoke)"
       },
       {
@@ -3543,12 +3543,12 @@
       },
       {
         "japanese": "スピーチ",
-        "reading": "すぴーち",
+        "reading": "スピーチ",
         "indonesian": "pidato"
       },
       {
         "japanese": "テーマ",
-        "reading": "てーま",
+        "reading": "テーマ",
         "indonesian": "topik; tema"
       },
       {
@@ -3623,7 +3623,7 @@
       },
       {
         "japanese": "マナーモード",
-        "reading": "まなーもーど",
+        "reading": "マナーモード",
         "indonesian": "mode senyap (silent mode)"
       },
       {
@@ -3663,12 +3663,12 @@
       },
       {
         "japanese": "ロビー",
-        "reading": "ろびー",
+        "reading": "ロビー",
         "indonesian": "lobi"
       },
       {
         "japanese": "ロールケーキ",
-        "reading": "ろーるけーき",
+        "reading": "ロールケーキ",
         "indonesian": "kue bolu gulung"
       },
       {
@@ -3718,17 +3718,17 @@
       },
       {
         "japanese": "バンブーダンス",
-        "reading": "ばんぶーだんす",
+        "reading": "バンブーダンス",
         "indonesian": "Tinikling (tarian tradisional Filipina menggunakan bambu)"
       },
       {
         "japanese": "バングラデシュ",
-        "reading": "ばんぐらでしゅ",
+        "reading": "バングラデシュ",
         "indonesian": "Bangladesh"
       },
       {
         "japanese": "サテー",
-        "reading": "さてー",
+        "reading": "サテー",
         "indonesian": "sate (makanan khas Indonesia)"
       }
     ],
